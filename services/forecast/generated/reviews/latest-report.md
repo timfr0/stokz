@@ -1,22 +1,22 @@
-# Stokz Daily Review - 2026-11-24
+# Stokz Daily Review - 2026-11-30
 
-Generated at: 2026-11-24T23:35:53.856844+00:00
+Generated at: 2026-11-30T23:35:44.985309+00:00
 Model: timesfm
-Market regime: defensive tape
+Market regime: cautious downside bias
 
 ## Summary
 
 - Analyst decision: Trim weak exposure and keep new adds on a leash.
 - Risk posture: Risk is not gone. Respect the trim list and do not turn watchlist names into forced trades.
-- Operator summary: The board reads defensive tape, with 0 buy setups and 5 risk-reduction names. Current evaluation history shows 100.0% 1D hit rate, so the edge looks real but still young.
-- Next session plan: Open with no standout longs on the main board, keep DELL, SPCX marked for risk control, and let weaker holds prove themselves before touching them.
+- Operator summary: The board reads cautious downside bias, with 0 buy setups and 2 risk-reduction names. Current evaluation history shows 100.0% 1D hit rate, so the edge looks real but still young.
+- Next session plan: Open with no standout longs on the main board, keep DELL, ORCL marked for risk control, and let weaker holds prove themselves before touching them.
 
 ## Board stats
 
 - Forecasts: 11
-- BUY / HOLD / SELL: 0 / 6 / 5
-- Bullish vs bearish: 0 / 11
-- Average forecast: -1.22%
+- BUY / HOLD / SELL: 0 / 9 / 2
+- Bullish vs bearish: 3 / 5
+- Average forecast: -0.13%
 - Average 1D hit rate: 100.0%
 
 ## Top longs
@@ -25,15 +25,14 @@ Market regime: defensive tape
 
 ## Risk reductions
 
-- SELL DELL | Risk reduction | forecast -3.22% | target $285.91 | conviction 35
-- SELL SPCX | Risk reduction | forecast -1.04% | target $124.51 | conviction 35
-- SELL ORCL | Risk reduction | forecast -0.66% | target $108.78 | conviction 35
+- SELL DELL | Risk reduction | forecast -0.40% | target $327.08 | conviction 35
+- SELL ORCL | Risk reduction | forecast -0.22% | target $110.20 | conviction 35
 
 ## Watchlist holds
 
-- HOLD SMCI | Watchlist only | forecast -2.28% | target $22.11 | conviction 35
-- HOLD MRVL | Watchlist only | forecast -1.87% | target $129.13 | conviction 35
-- HOLD AMD | Watchlist only | forecast -1.64% | target $406.55 | conviction 35
+- HOLD SMCI | Watchlist only | forecast -1.11% | target $23.52 | conviction 35
+- HOLD AMD | Watchlist only | forecast -0.70% | target $424.79 | conviction 35
+- HOLD AVGO | Existing position management | forecast +0.62% | target $326.33 | conviction 35
 
 ## Research news feed
 
