@@ -1,18 +1,18 @@
 [
   {
-    "ticker": "DELL",
-    "companyName": "Dell Technologies Inc.",
+    "ticker": "AMD",
+    "companyName": "Advanced Micro Devices, Inc.",
     "sector": "Technology",
-    "industry": "Computer Hardware",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 298.3,
-    "entryPriceTarget": 297.25,
-    "stopPrice": 273.28,
-    "targetPrice": 295.3,
-    "bias": "bearish",
-    "basePredictedReturn": -0.010102,
-    "adjustedPredictedReturn": -0.010102,
+    "industry": "Semiconductors",
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 454.45,
+    "entryPriceTarget": 452.68,
+    "stopPrice": 428.32,
+    "targetPrice": 459.54,
+    "bias": "bullish",
+    "basePredictedReturn": 0.011142,
+    "adjustedPredictedReturn": 0.011142,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
@@ -20,40 +20,40 @@
     "confidenceLabel": "high",
     "confidenceScore": 68,
     "baseConfidenceScore": 68,
-    "signalDirection": "SHORT",
-    "portfolioAction": "SELL",
-    "trendBias": "Downtrend",
-    "trendSummary": "Price trend is weakening across both short and medium windows.",
-    "shortTermTrend": -0.127752,
-    "mediumTermTrend": -0.069412,
+    "signalDirection": "LONG",
+    "portfolioAction": "BUY",
+    "trendBias": "Uptrend",
+    "trendSummary": "Short-term tape and medium-term structure are fighting each other.",
+    "shortTermTrend": 0.037913,
+    "mediumTermTrend": -0.097257,
     "modelName": "timesfm",
-    "setupLabel": "Risk reduction",
+    "setupLabel": "Fresh long setup",
     "convictionScore": 35,
     "adjustedConvictionScore": 68,
     "newsBias": "mixed",
     "newsImpactScore": 0,
     "communitySentimentScore": 0,
     "communitySentimentLabel": "mixed",
-    "overallSentimentScore": -4,
-    "overallSentimentLabel": "bearish",
+    "overallSentimentScore": 2,
+    "overallSentimentLabel": "mixed",
     "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.08,
-    "expectedMoveLow": -0.087592,
-    "expectedMoveHigh": 0.067388,
-    "marketCap": 185999633330.12,
-    "averageVolume": 8152340,
-    "yearHigh": 595.51,
-    "yearLow": 110.22,
-    "analystTarget": 477.24,
-    "earningsDate": "2027-02-25",
-    "daysToEarnings": 72,
+    "riskRewardRatio": 0.28,
+    "expectedMoveLow": -0.059221,
+    "expectedMoveHigh": 0.081506,
+    "marketCap": 752144569853.29,
+    "averageVolume": 24962140,
+    "yearHigh": 658.52,
+    "yearLow": 188.22,
+    "analystTarget": 643.13,
+    "earningsDate": "2027-02-02",
+    "daysToEarnings": 48,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": -0.010102,
-        "targetClose": 295.3,
+        "predictedReturn": 0.011142,
+        "targetClose": 459.54,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -61,8 +61,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": -0.016669,
-        "targetClose": 293.37,
+        "predictedReturn": 0.018385,
+        "targetClose": 462.88,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -70,8 +70,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": -0.022225,
-        "targetClose": 291.74,
+        "predictedReturn": 0.024513,
+        "targetClose": 465.73,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -81,8 +81,8 @@
       {
         "id": "bear",
         "label": "Bear case",
-        "probability": 24,
-        "targetPrice": 270.9,
+        "probability": 10,
+        "targetPrice": 425.79,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
@@ -90,15 +90,15 @@
         "id": "base",
         "label": "Base case",
         "probability": 66,
-        "targetPrice": 293.37,
+        "targetPrice": 462.88,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
       {
         "id": "bull",
         "label": "Bull case",
-        "probability": 10,
-        "targetPrice": 319.09,
+        "probability": 24,
+        "targetPrice": 493.04,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -106,12 +106,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 295.30, 3D points toward 293.37, and 5D stretches toward 291.74.",
+        "body": "1D projects 459.54, 3D points toward 462.88, and 5D stretches toward 465.73.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is -12.78% over 5D and -6.94% over 20D. Current structural read is downtrend, which is why the model is not working in a vacuum.",
+        "body": "Price is +3.79% over 5D and -9.73% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -121,161 +121,21 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 15.50% top to bottom. Earnings are roughly 72 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 14.07% top to bottom. Earnings are roughly 48 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
     "newsItems": [],
     "communityItems": [],
     "aiSummary": {
-      "headline": "SELL DELL today",
-      "predictedMove": "-1.01% next day toward $295.30, and -2.22% over 5D toward $291.74.",
-      "actionSummary": "Dell Technologies Inc. screens as a sell today because the model stays bearish, the price trend reads downtrend, news is mixed, and community chatter is mixed. Overall sentiment reads bearish.",
+      "headline": "BUY AMD today",
+      "predictedMove": "+1.11% next day toward $459.54, and +2.45% over 5D toward $465.73.",
+      "actionSummary": "Advanced Micro Devices, Inc. screens as a buy today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
       "whyToday": [
-        "Prediction model: -1.01% next day toward $295.30, and -2.22% over 5D toward $291.74.",
-        "Price trend: Price trend is weakening across both short and medium windows.",
+        "Prediction model: +1.11% next day toward $459.54, and +2.45% over 5D toward $465.73.",
+        "Price trend: Short-term tape and medium-term structure are fighting each other.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 72 day(s) away."
-      ]
-    }
-  },
-  {
-    "ticker": "AMD",
-    "companyName": "Advanced Micro Devices, Inc.",
-    "sector": "Technology",
-    "industry": "Semiconductors",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 415.79,
-    "entryPriceTarget": 415.7,
-    "stopPrice": 396.62,
-    "targetPrice": 415.54,
-    "bias": "neutral",
-    "basePredictedReturn": -0.000596,
-    "adjustedPredictedReturn": -0.000596,
-    "calibrationEnabled": false,
-    "calibrationModelVersion": null,
-    "calibrationStatus": "disabled",
-    "calibrationReasons": [],
-    "confidenceLabel": "low",
-    "confidenceScore": 48,
-    "baseConfidenceScore": 48,
-    "signalDirection": "FLAT",
-    "portfolioAction": "HOLD",
-    "trendBias": "Range",
-    "trendSummary": "Price trend is fragile and still leaning lower.",
-    "shortTermTrend": -0.007566,
-    "mediumTermTrend": -0.175478,
-    "modelName": "timesfm",
-    "setupLabel": "Watchlist only",
-    "convictionScore": 35,
-    "adjustedConvictionScore": 48,
-    "newsBias": "mixed",
-    "newsImpactScore": 0,
-    "communitySentimentScore": 0,
-    "communitySentimentLabel": "mixed",
-    "overallSentimentScore": -1,
-    "overallSentimentLabel": "mixed",
-    "confidenceAdjustment": 0,
-    "eventRisk": "low",
-    "riskRewardRatio": 0.01,
-    "expectedMoveLow": -0.047197,
-    "expectedMoveHigh": 0.046005,
-    "marketCap": 688159728740.08,
-    "averageVolume": 25558640,
-    "yearHigh": 658.52,
-    "yearLow": 188.22,
-    "analystTarget": 643.13,
-    "earningsDate": "2027-02-02",
-    "daysToEarnings": 49,
-    "timeframes": [
-      {
-        "label": "1D",
-        "horizonDays": 1,
-        "predictedReturn": -0.000596,
-        "targetClose": 415.54,
-        "confidenceBand": "highest",
-        "hitRate": 0.64,
-        "mae": 0.011
-      },
-      {
-        "label": "3D",
-        "horizonDays": 3,
-        "predictedReturn": -0.000983,
-        "targetClose": 415.38,
-        "confidenceBand": "moderate",
-        "hitRate": 0.57,
-        "mae": 0.018
-      },
-      {
-        "label": "5D",
-        "horizonDays": 5,
-        "predictedReturn": -0.001311,
-        "targetClose": 415.25,
-        "confidenceBand": "lower",
-        "hitRate": 0.52,
-        "mae": 0.024
-      }
-    ],
-    "scenarios": [
-      {
-        "id": "bear",
-        "label": "Bear case",
-        "probability": 18,
-        "targetPrice": 394.75,
-        "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
-        "tone": "bear"
-      },
-      {
-        "id": "base",
-        "label": "Base case",
-        "probability": 64,
-        "targetPrice": 415.38,
-        "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
-        "tone": "base"
-      },
-      {
-        "id": "bull",
-        "label": "Bull case",
-        "probability": 18,
-        "targetPrice": 435.37,
-        "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
-        "tone": "bull"
-      }
-    ],
-    "reasons": [
-      {
-        "title": "Forecast median",
-        "body": "1D projects 415.54, 3D points toward 415.38, and 5D stretches toward 415.25.",
-        "tone": "forecast"
-      },
-      {
-        "title": "Price trend",
-        "body": "Price is -0.76% over 5D and -17.55% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
-        "tone": "trend"
-      },
-      {
-        "title": "Headline and chatter",
-        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
-        "tone": "news"
-      },
-      {
-        "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 9.32% top to bottom. Earnings are roughly 49 day(s) out, so event risk stays on the board. Current event-risk state is low.",
-        "tone": "event"
-      }
-    ],
-    "newsItems": [],
-    "communityItems": [],
-    "aiSummary": {
-      "headline": "HOLD AMD today",
-      "predictedMove": "-0.06% next day toward $415.54, and -0.13% over 5D toward $415.25.",
-      "actionSummary": "Advanced Micro Devices, Inc. screens as a hold today because the model stays neutral, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
-      "whyToday": [
-        "Prediction model: -0.06% next day toward $415.54, and -0.13% over 5D toward $415.25.",
-        "Price trend: Price trend is fragile and still leaning lower.",
-        "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 49 day(s) away."
+        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 48 day(s) away."
       ]
     }
   },
@@ -284,56 +144,56 @@
     "companyName": "Arista Networks, Inc.",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 190.48,
-    "entryPriceTarget": 190.42,
-    "stopPrice": 184.11,
-    "targetPrice": 190.65,
-    "bias": "neutral",
-    "basePredictedReturn": 0.00088,
-    "adjustedPredictedReturn": 0.00088,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 204.11,
+    "entryPriceTarget": 203.62,
+    "stopPrice": 196.86,
+    "targetPrice": 205.5,
+    "bias": "bullish",
+    "basePredictedReturn": 0.006796,
+    "adjustedPredictedReturn": 0.006796,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
-    "confidenceLabel": "low",
-    "confidenceScore": 48,
-    "baseConfidenceScore": 48,
-    "signalDirection": "FLAT",
-    "portfolioAction": "HOLD",
-    "trendBias": "Range",
-    "trendSummary": "Short-term tape and medium-term structure are fighting each other.",
-    "shortTermTrend": -0.016217,
-    "mediumTermTrend": 0.018501,
+    "confidenceLabel": "medium",
+    "confidenceScore": 58,
+    "baseConfidenceScore": 58,
+    "signalDirection": "LONG",
+    "portfolioAction": "BUY",
+    "trendBias": "Uptrend",
+    "trendSummary": "Price trend is rising cleanly across both short and medium windows.",
+    "shortTermTrend": 0.046718,
+    "mediumTermTrend": 0.094893,
     "modelName": "timesfm",
-    "setupLabel": "Watchlist only",
+    "setupLabel": "Fresh long setup",
     "convictionScore": 35,
-    "adjustedConvictionScore": 48,
+    "adjustedConvictionScore": 58,
     "newsBias": "mixed",
     "newsImpactScore": 0,
     "communitySentimentScore": 0,
     "communitySentimentLabel": "mixed",
-    "overallSentimentScore": -1,
-    "overallSentimentLabel": "mixed",
+    "overallSentimentScore": 4,
+    "overallSentimentLabel": "bullish",
     "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.04,
-    "expectedMoveLow": -0.034015,
-    "expectedMoveHigh": 0.035775,
-    "marketCap": 240652871372.96,
-    "averageVolume": 7122470,
+    "riskRewardRatio": 0.28,
+    "expectedMoveLow": -0.036187,
+    "expectedMoveHigh": 0.049779,
+    "marketCap": 257873051367.97,
+    "averageVolume": 7182620,
     "yearHigh": 217.41,
     "yearLow": 115.42,
     "analystTarget": 249.3,
     "earningsDate": "2027-02-09",
-    "daysToEarnings": 56,
+    "daysToEarnings": 55,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": 0.00088,
-        "targetClose": 190.65,
+        "predictedReturn": 0.006796,
+        "targetClose": 205.5,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -341,8 +201,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": 0.001452,
-        "targetClose": 190.76,
+        "predictedReturn": 0.011214,
+        "targetClose": 206.41,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -350,8 +210,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": 0.001937,
-        "targetClose": 190.85,
+        "predictedReturn": 0.014952,
+        "targetClose": 207.18,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -361,16 +221,16 @@
       {
         "id": "bear",
         "label": "Bear case",
-        "probability": 18,
-        "targetPrice": 183.48,
+        "probability": 22,
+        "targetPrice": 196.14,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
       {
         "id": "base",
         "label": "Base case",
-        "probability": 64,
-        "targetPrice": 190.76,
+        "probability": 60,
+        "targetPrice": 206.41,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
@@ -378,7 +238,7 @@
         "id": "bull",
         "label": "Bull case",
         "probability": 18,
-        "targetPrice": 197.42,
+        "targetPrice": 214.53,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -386,12 +246,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 190.65, 3D points toward 190.76, and 5D stretches toward 190.85.",
+        "body": "1D projects 205.50, 3D points toward 206.41, and 5D stretches toward 207.18.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is -1.62% over 5D and +1.85% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "body": "Price is +4.67% over 5D and +9.49% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -401,91 +261,79 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 6.98% top to bottom. Earnings are roughly 56 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 8.60% top to bottom. Earnings are roughly 55 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
     "newsItems": [],
-    "communityItems": [
-      {
-        "id": "community:3:reddit",
-        "ticker": "ANET",
-        "title": "Should I convert a stock Anet A8 to Switchwire?",
-        "summary": "Should I convert a stock Anet A8 to Switchwire? Reddit",
-        "source": "Reddit",
-        "sourceType": "reddit",
-        "publishedAt": "Tue, 11 Apr 2023 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM1JuUC1RUzlMM3JBdU5xNkEtd29IQ1RneldxcFU0RU44Q1J1eWRQV01PdnpJNzRqUFpQanJsWEx3ZDZFeHpCalJPcHg1QlVSLWN0Tnd3UFU5cG9fY3NwTTY4c3hGVXY3dHNtSHB6VFJYbHlITkNpeHZZUUtleGpPMnYxcmg2bGFXTkNMXy1FNU4zRmdUT25vSllELTRJNzRpeTlR?oc=5",
-        "query": "\"ANET\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-      }
-    ],
+    "communityItems": [],
     "aiSummary": {
-      "headline": "HOLD ANET today",
-      "predictedMove": "+0.09% next day toward $190.65, and +0.19% over 5D toward $190.85.",
-      "actionSummary": "Arista Networks, Inc. screens as a hold today because the model stays neutral, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
+      "headline": "BUY ANET today",
+      "predictedMove": "+0.68% next day toward $205.50, and +1.50% over 5D toward $207.18.",
+      "actionSummary": "Arista Networks, Inc. screens as a buy today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is mixed. Overall sentiment reads bullish.",
       "whyToday": [
-        "Prediction model: +0.09% next day toward $190.65, and +0.19% over 5D toward $190.85.",
-        "Price trend: Short-term tape and medium-term structure are fighting each other.",
+        "Prediction model: +0.68% next day toward $205.50, and +1.50% over 5D toward $207.18.",
+        "Price trend: Price trend is rising cleanly across both short and medium windows.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 56 day(s) away."
+        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 55 day(s) away."
       ]
     }
   },
   {
-    "ticker": "AVGO",
-    "companyName": "Broadcom Inc.",
+    "ticker": "MRVL",
+    "companyName": "Marvell Technology, Inc.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 349.95,
-    "entryPriceTarget": 348.96,
-    "stopPrice": 339.98,
-    "targetPrice": 352.79,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 159.15,
+    "entryPriceTarget": 158.5,
+    "stopPrice": 148.3,
+    "targetPrice": 161.01,
     "bias": "bullish",
-    "basePredictedReturn": 0.008096,
-    "adjustedPredictedReturn": 0.008096,
+    "basePredictedReturn": 0.011596,
+    "adjustedPredictedReturn": 0.011596,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
-    "confidenceLabel": "medium",
-    "confidenceScore": 70,
-    "baseConfidenceScore": 58,
+    "confidenceLabel": "high",
+    "confidenceScore": 68,
+    "baseConfidenceScore": 68,
     "signalDirection": "LONG",
-    "portfolioAction": "HOLD",
+    "portfolioAction": "BUY",
     "trendBias": "Uptrend",
     "trendSummary": "Price trend is rising cleanly across both short and medium windows.",
-    "shortTermTrend": 0.121491,
-    "mediumTermTrend": 0.04964,
+    "shortTermTrend": 0.034247,
+    "mediumTermTrend": 0.069988,
     "modelName": "timesfm",
-    "setupLabel": "Existing position management",
+    "setupLabel": "Fresh long setup",
     "convictionScore": 35,
-    "adjustedConvictionScore": 70,
+    "adjustedConvictionScore": 68,
     "newsBias": "mixed",
     "newsImpactScore": 0,
-    "communitySentimentScore": 6,
-    "communitySentimentLabel": "positive",
-    "overallSentimentScore": 10,
+    "communitySentimentScore": 0,
+    "communitySentimentLabel": "mixed",
+    "overallSentimentScore": 4,
     "overallSentimentLabel": "bullish",
-    "confidenceAdjustment": 12,
+    "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.43,
-    "expectedMoveLow": -0.028891,
-    "expectedMoveHigh": 0.045083,
-    "marketCap": 1670531829528.6,
-    "averageVolume": 32642130,
-    "yearHigh": 495.0,
-    "yearLow": 278.0,
-    "analystTarget": 502.07,
-    "earningsDate": "2027-03-03",
+    "riskRewardRatio": 0.25,
+    "expectedMoveLow": -0.070586,
+    "expectedMoveHigh": 0.093778,
+    "marketCap": 143231493206.97,
+    "averageVolume": 25617590,
+    "yearHigh": 329.88,
+    "yearLow": 70.69,
+    "analystTarget": 254.86,
+    "earningsDate": "2027-03-04",
     "daysToEarnings": 78,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": 0.008096,
-        "targetClose": 352.79,
+        "predictedReturn": 0.011596,
+        "targetClose": 161.01,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -493,8 +341,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": 0.013358,
-        "targetClose": 354.66,
+        "predictedReturn": 0.019133,
+        "targetClose": 162.22,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -502,8 +350,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": 0.017811,
-        "targetClose": 356.24,
+        "predictedReturn": 0.02551,
+        "targetClose": 163.26,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -514,23 +362,23 @@
         "id": "bear",
         "label": "Bear case",
         "probability": 10,
-        "targetPrice": 339.0,
+        "targetPrice": 147.26,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
       {
         "id": "base",
         "label": "Base case",
-        "probability": 60,
-        "targetPrice": 354.66,
+        "probability": 66,
+        "targetPrice": 162.22,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
       {
         "id": "bull",
         "label": "Bull case",
-        "probability": 30,
-        "targetPrice": 366.09,
+        "probability": 24,
+        "targetPrice": 174.8,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -538,128 +386,106 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 352.79, 3D points toward 354.66, and 5D stretches toward 356.24.",
+        "body": "1D projects 161.01, 3D points toward 162.22, and 5D stretches toward 163.26.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is +12.15% over 5D and +4.96% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
+        "body": "Price is +3.42% over 5D and +7.00% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
         "title": "Headline and chatter",
-        "body": "Current headline read is mixed, while community chatter reads positive. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
+        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
         "tone": "news"
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 7.40% top to bottom. Earnings are roughly 78 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 16.44% top to bottom. Earnings are roughly 78 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
     "newsItems": [],
     "communityItems": [
       {
-        "id": "community:1:twitter",
-        "ticker": "AVGO",
-        "title": "Broadcom $AVGO surges 9%, on track for its best day since November 2025, two days after beating earnings expectations, reporting 245% growth in AI chip revenue and raising its FY27 AI revenue outlook.",
-        "summary": "Broadcom $AVGO surges 9%, on track for its best day since November 2025, two days after beating earnings expectations, reporting 245% growth in AI chip revenue and raising its FY27 AI revenue outlook. X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Fri, 11 Dec 2026 18:59:56 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFVUJiN0VFY05DbW9vNFQ2WGxwaWFEbjlHNDhsMzhMWDlLS2F3ZTYtWmRxOTVMRGhiVFljaDRHNnlmWXVHR3Q5ZUEwakJmQUVaSWREVXB4eXlCdjRFNXNhcE5iSQ?oc=5",
-        "query": "AVGO stock site:reddit.com OR site:x.com OR site:twitter.com"
-      },
-      {
         "id": "community:3:twitter",
-        "ticker": "AVGO",
-        "title": "The #AI trade left Broadcom behind. AVGO's earnings expectations have outpaced AI peers. Its stock hasn't. Use GF on the Bloomberg Terminal GF to perform a visual analysis of a company's fundamentals, so you can identify key trends impacting a company,",
-        "summary": "The #AI trade left Broadcom behind. AVGO's earnings expectations have outpaced AI peers. Its stock hasn't. Use GF on the Bloomberg Terminal GF to perform a visual analysis of a company's fundamentals, so you can identify key trends impacting a company, X",
+        "ticker": "MRVL",
+        "title": "MARVELL GIVES AN UPDATE ON ITS $115 BILLION ALL-STOCK LUMENTUM DEAL: - TERMS: $LITE SHAREHOLDERS GET 4.5 $MRVL SHARES FOR EACH LUMENTUM SHARE - FY31 COMBINED NON-GAAP EPS TARGET: OVER $35, VS. OVER $30",
+        "summary": "MARVELL GIVES AN UPDATE ON ITS $115 BILLION ALL-STOCK LUMENTUM DEAL: - TERMS: $LITE SHAREHOLDERS GET 4.5 $MRVL SHARES FOR EACH LUMENTUM SHARE - FY31 COMBINED NON-GAAP EPS TARGET: OVER $35, VS. OVER $30 X",
         "source": "X",
         "sourceType": "twitter",
-        "publishedAt": "Wed, 09 Dec 2026 13:00:01 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4c2p4TXVKTjBFX1V1TjdZcG1XTXVlOWVvLWFIdnhkUHkwdUlLZ0YyWTdmQzJuVWlUY3hpcGVpSXBEXzhORFNvZVoxSDZjR0FxRFR5YU9ZM2lOamF0aGNCX0pB?oc=5",
-        "query": "AVGO stock site:reddit.com OR site:x.com OR site:twitter.com"
-      },
-      {
-        "id": "community:3:twitter",
-        "ticker": "AVGO",
-        "title": "BROADCOM $AVGO JUST REPORTED EARNINGS EPS of $3.91 beating expectations of $3.75\ud83d\udfe2 Revenue of $35.4 beating expectations of $34.9B\ud83d\udfe2",
-        "summary": "BROADCOM $AVGO JUST REPORTED EARNINGS EPS of $3.91 beating expectations of $3.75\ud83d\udfe2 Revenue of $35.4 beating expectations of $34.9B\ud83d\udfe2 X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Wed, 09 Dec 2026 21:15:28 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yVjdlcjJZSXdGaG9ac2dGTHdFdFdRNHZzeE44WU04SHJHZVBEbHpnX1M4cy1DREwtQnhTNlBPbEFXa1YxaW5SXzJtcG9sa0VraGpVeDBELTduOXM0Q2Rpbk9aMA?oc=5",
-        "query": "\"AVGO\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+        "publishedAt": "Tue, 01 Dec 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xQ0hZTTU4Q2RlM1ZVTjV0U3h5OHBISTBDRF9kZUpmd1lEY3R1eGZ6MkV3YXg4Z1YxSDd1clZjcndvcWJBTUt2LUxEbDR1ZERneGxmRGdZd1hGbEp6RjJTU1ZKNA?oc=5",
+        "query": "\"MRVL\" stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
-      "headline": "HOLD AVGO today",
-      "predictedMove": "+0.81% next day toward $352.79, and +1.78% over 5D toward $356.24.",
-      "actionSummary": "Broadcom Inc. screens as a hold today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is positive. Overall sentiment reads bullish.",
+      "headline": "BUY MRVL today",
+      "predictedMove": "+1.16% next day toward $161.01, and +2.55% over 5D toward $163.26.",
+      "actionSummary": "Marvell Technology, Inc. screens as a buy today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is mixed. Overall sentiment reads bullish.",
       "whyToday": [
-        "Prediction model: +0.81% next day toward $352.79, and +1.78% over 5D toward $356.24.",
+        "Prediction model: +1.16% next day toward $161.01, and +2.55% over 5D toward $163.26.",
         "Price trend: Price trend is rising cleanly across both short and medium windows.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: positive from 3 Reddit/X search hit(s). Earnings are 78 day(s) away."
+        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 78 day(s) away."
       ]
     }
   },
   {
-    "ticker": "CLS",
-    "companyName": "Celestica, Inc.",
-    "sector": "Technology",
-    "industry": "Electronic Components",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 203.42,
-    "entryPriceTarget": 202.87,
-    "stopPrice": 190.37,
-    "targetPrice": 201.85,
-    "bias": "bearish",
-    "basePredictedReturn": -0.007726,
-    "adjustedPredictedReturn": -0.007726,
+    "ticker": "VRT",
+    "companyName": "Vertiv Holdings, LLC",
+    "sector": "Industrials",
+    "industry": "Electrical Equipment & Parts",
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 181.13,
+    "entryPriceTarget": 180.63,
+    "stopPrice": 173.24,
+    "targetPrice": 182.55,
+    "bias": "bullish",
+    "basePredictedReturn": 0.00783,
+    "adjustedPredictedReturn": 0.00783,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
     "confidenceLabel": "medium",
-    "confidenceScore": 62,
+    "confidenceScore": 58,
     "baseConfidenceScore": 58,
-    "signalDirection": "SHORT",
-    "portfolioAction": "HOLD",
+    "signalDirection": "LONG",
+    "portfolioAction": "BUY",
     "trendBias": "Range",
-    "trendSummary": "Short-term tape and medium-term structure are fighting each other.",
-    "shortTermTrend": 0.063078,
-    "mediumTermTrend": -0.147014,
+    "trendSummary": "Price trend is weakening across both short and medium windows.",
+    "shortTermTrend": -0.021078,
+    "mediumTermTrend": -0.048026,
     "modelName": "timesfm",
-    "setupLabel": "Watchlist only",
+    "setupLabel": "Fresh long setup",
     "convictionScore": 35,
-    "adjustedConvictionScore": 62,
+    "adjustedConvictionScore": 58,
     "newsBias": "mixed",
     "newsImpactScore": 0,
-    "communitySentimentScore": 2,
-    "communitySentimentLabel": "positive",
+    "communitySentimentScore": 0,
+    "communitySentimentLabel": "mixed",
     "overallSentimentScore": 0,
     "overallSentimentLabel": "mixed",
-    "confidenceAdjustment": 4,
+    "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.08,
-    "expectedMoveLow": -0.066327,
-    "expectedMoveHigh": 0.050874,
-    "marketCap": 25653663752.44,
-    "averageVolume": 2682380,
-    "yearHigh": 474.03,
-    "yearLow": 169.54,
-    "analystTarget": 454.3,
-    "earningsDate": "2027-01-27",
-    "daysToEarnings": 43,
+    "riskRewardRatio": 0.26,
+    "expectedMoveLow": -0.044551,
+    "expectedMoveHigh": 0.060212,
+    "marketCap": 69745995935.91,
+    "averageVolume": 5161060,
+    "yearHigh": 379.93,
+    "yearLow": 147.82,
+    "analystTarget": 315.59,
+    "earningsDate": "2027-02-10",
+    "daysToEarnings": 56,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": -0.007726,
-        "targetClose": 201.85,
+        "predictedReturn": 0.00783,
+        "targetClose": 182.55,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -667,8 +493,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": -0.012749,
-        "targetClose": 200.84,
+        "predictedReturn": 0.01292,
+        "targetClose": 183.49,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -676,8 +502,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": -0.016998,
-        "targetClose": 199.99,
+        "predictedReturn": 0.017226,
+        "targetClose": 184.28,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -688,7 +514,7 @@
         "id": "bear",
         "label": "Bear case",
         "probability": 22,
-        "targetPrice": 189.11,
+        "targetPrice": 172.47,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
@@ -696,7 +522,7 @@
         "id": "base",
         "label": "Base case",
         "probability": 60,
-        "targetPrice": 200.84,
+        "targetPrice": 183.49,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
@@ -704,7 +530,7 @@
         "id": "bull",
         "label": "Bull case",
         "probability": 18,
-        "targetPrice": 214.04,
+        "targetPrice": 192.37,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -712,117 +538,94 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 201.85, 3D points toward 200.84, and 5D stretches toward 199.99.",
+        "body": "1D projects 182.55, 3D points toward 183.49, and 5D stretches toward 184.28.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is +6.31% over 5D and -14.70% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "body": "Price is -2.11% over 5D and -4.80% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
         "title": "Headline and chatter",
-        "body": "Current headline read is mixed, while community chatter reads positive. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
+        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
         "tone": "news"
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 11.72% top to bottom. Earnings are roughly 43 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 10.48% top to bottom. Earnings are roughly 56 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
     "newsItems": [],
-    "communityItems": [
-      {
-        "id": "community:2:twitter",
-        "ticker": "CLS",
-        "title": "@PeterPrunt Stock blogger @PeterPrunt helped me slow down and focus better. His daily updates are practical. I\u2019ve made about $9,920 following him over the last few months $CLS $ASML #Stocks #DayTrading #SwingTrading",
-        "summary": "@PeterPrunt Stock blogger @PeterPrunt helped me slow down and focus better. His daily updates are practical. I\u2019ve made about $9,920 following him over the last few months $CLS $ASML #Stocks #DayTrading #SwingTrading X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Thu, 10 Dec 2026 05:27:54 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVYWNxZ19pWVM2b09XTm9ZQUZkcHJwV01wd3BtOUhPT2tnaG5BNl96alFTVzZibnc0cHg5OVBjbnlmcmNuWGtPd2poSVVNQVJxdzJKdng3Ukd5SmhudkVmRTlSdHA1Zw?oc=5",
-        "query": "\"CLS\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-      },
-      {
-        "id": "community:3:twitter",
-        "ticker": "CLS",
-        "title": "@MarkLautr $BMNR $MU $QQQ $META $CLS Been following stock blogger @PeterPrunt for about six months. His notes are usually straightforward and focused on process.",
-        "summary": "@MarkLautr $BMNR $MU $QQQ $META $CLS Been following stock blogger @PeterPrunt for about six months. His notes are usually straightforward and focused on process. X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Fri, 11 Dec 2026 08:18:15 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNLUFFV1c0WWlfakZaaWdWdXhKcDMtQVVkVHNOaGEyY2RmdzltSy1UT0FEd09zUUhPaVJzSEk2WlRtMUFCYVh4WXVudmhzZXdsWkxMcm1ZdTduSmhLWUhR?oc=5",
-        "query": "\"CLS\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-      }
-    ],
+    "communityItems": [],
     "aiSummary": {
-      "headline": "HOLD CLS today",
-      "predictedMove": "-0.77% next day toward $201.85, and -1.70% over 5D toward $199.99.",
-      "actionSummary": "Celestica, Inc. screens as a hold today because the model stays bearish, the price trend reads range, news is mixed, and community chatter is positive. Overall sentiment reads mixed.",
+      "headline": "BUY VRT today",
+      "predictedMove": "+0.78% next day toward $182.55, and +1.72% over 5D toward $184.28.",
+      "actionSummary": "Vertiv Holdings, LLC screens as a buy today because the model stays bullish, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
       "whyToday": [
-        "Prediction model: -0.77% next day toward $201.85, and -1.70% over 5D toward $199.99.",
-        "Price trend: Short-term tape and medium-term structure are fighting each other.",
+        "Prediction model: +0.78% next day toward $182.55, and +1.72% over 5D toward $184.28.",
+        "Price trend: Price trend is weakening across both short and medium windows.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: positive from 2 Reddit/X search hit(s). Earnings are 43 day(s) away."
+        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 56 day(s) away."
       ]
     }
   },
   {
-    "ticker": "MRVL",
-    "companyName": "Marvell Technology, Inc.",
+    "ticker": "AVGO",
+    "companyName": "Broadcom Inc.",
     "sector": "Technology",
     "industry": "Semiconductors",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 149.16,
-    "entryPriceTarget": 149.03,
-    "stopPrice": 139.14,
-    "targetPrice": 148.79,
-    "bias": "bearish",
-    "basePredictedReturn": -0.00251,
-    "adjustedPredictedReturn": -0.00251,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 360.68,
+    "entryPriceTarget": 359.21,
+    "stopPrice": 348.67,
+    "targetPrice": 364.89,
+    "bias": "bullish",
+    "basePredictedReturn": 0.011608,
+    "adjustedPredictedReturn": 0.011608,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
-    "confidenceLabel": "medium",
-    "confidenceScore": 64,
-    "baseConfidenceScore": 58,
-    "signalDirection": "SHORT",
+    "confidenceLabel": "high",
+    "confidenceScore": 68,
+    "baseConfidenceScore": 68,
+    "signalDirection": "LONG",
     "portfolioAction": "HOLD",
-    "trendBias": "Range",
-    "trendSummary": "Price trend is constructive, but not euphoric.",
-    "shortTermTrend": 0.016146,
-    "mediumTermTrend": 0.026142,
+    "trendBias": "Uptrend",
+    "trendSummary": "Price trend is rising cleanly across both short and medium windows.",
+    "shortTermTrend": 0.140058,
+    "mediumTermTrend": 0.055855,
     "modelName": "timesfm",
-    "setupLabel": "Watchlist only",
+    "setupLabel": "Existing position management",
     "convictionScore": 35,
-    "adjustedConvictionScore": 64,
+    "adjustedConvictionScore": 68,
     "newsBias": "mixed",
     "newsImpactScore": 0,
-    "communitySentimentScore": 3,
-    "communitySentimentLabel": "positive",
-    "overallSentimentScore": 2,
-    "overallSentimentLabel": "mixed",
-    "confidenceAdjustment": 6,
+    "communitySentimentScore": 0,
+    "communitySentimentLabel": "mixed",
+    "overallSentimentScore": 4,
+    "overallSentimentLabel": "bullish",
+    "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.02,
-    "expectedMoveLow": -0.069539,
-    "expectedMoveHigh": 0.064519,
-    "marketCap": 134240721775.82,
-    "averageVolume": 28991970,
-    "yearHigh": 329.88,
-    "yearLow": 70.69,
-    "analystTarget": 254.86,
-    "earningsDate": "2027-03-04",
-    "daysToEarnings": 79,
+    "riskRewardRatio": 0.54,
+    "expectedMoveLow": -0.033866,
+    "expectedMoveHigh": 0.057082,
+    "marketCap": 1721752784745.09,
+    "averageVolume": 33288510,
+    "yearHigh": 495.0,
+    "yearLow": 278.0,
+    "analystTarget": 502.07,
+    "earningsDate": "2027-03-03",
+    "daysToEarnings": 77,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": -0.00251,
-        "targetClose": 148.79,
+        "predictedReturn": 0.011608,
+        "targetClose": 364.89,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -830,8 +633,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": -0.004142,
-        "targetClose": 148.54,
+        "predictedReturn": 0.019154,
+        "targetClose": 367.65,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -839,8 +642,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": -0.005522,
-        "targetClose": 148.34,
+        "predictedReturn": 0.025539,
+        "targetClose": 370.01,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -850,24 +653,24 @@
       {
         "id": "bear",
         "label": "Bear case",
-        "probability": 24,
-        "targetPrice": 138.18,
+        "probability": 10,
+        "targetPrice": 347.49,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
       {
         "id": "base",
         "label": "Base case",
-        "probability": 60,
-        "targetPrice": 148.54,
+        "probability": 66,
+        "targetPrice": 367.65,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
       {
         "id": "bull",
         "label": "Bull case",
-        "probability": 16,
-        "targetPrice": 159.1,
+        "probability": 24,
+        "targetPrice": 381.87,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -875,22 +678,162 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 148.79, 3D points toward 148.54, and 5D stretches toward 148.34.",
+        "body": "1D projects 364.89, 3D points toward 367.65, and 5D stretches toward 370.01.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is +1.61% over 5D and +2.61% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "body": "Price is +14.01% over 5D and +5.59% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
         "title": "Headline and chatter",
-        "body": "Current headline read is mixed, while community chatter reads positive. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
+        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
         "tone": "news"
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 13.41% top to bottom. Earnings are roughly 79 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 9.09% top to bottom. Earnings are roughly 77 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "tone": "event"
+      }
+    ],
+    "newsItems": [],
+    "communityItems": [],
+    "aiSummary": {
+      "headline": "HOLD AVGO today",
+      "predictedMove": "+1.16% next day toward $364.89, and +2.55% over 5D toward $370.01.",
+      "actionSummary": "Broadcom Inc. screens as a hold today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is mixed. Overall sentiment reads bullish.",
+      "whyToday": [
+        "Prediction model: +1.16% next day toward $364.89, and +2.55% over 5D toward $370.01.",
+        "Price trend: Price trend is rising cleanly across both short and medium windows.",
+        "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
+        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 77 day(s) away."
+      ]
+    }
+  },
+  {
+    "ticker": "CLS",
+    "companyName": "Celestica, Inc.",
+    "sector": "Technology",
+    "industry": "Electronic Components",
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 230.11,
+    "entryPriceTarget": 230.03,
+    "stopPrice": 219.39,
+    "targetPrice": 230.33,
+    "bias": "neutral",
+    "basePredictedReturn": 0.000945,
+    "adjustedPredictedReturn": 0.000945,
+    "calibrationEnabled": false,
+    "calibrationModelVersion": null,
+    "calibrationStatus": "disabled",
+    "calibrationReasons": [],
+    "confidenceLabel": "low",
+    "confidenceScore": 50,
+    "baseConfidenceScore": 48,
+    "signalDirection": "FLAT",
+    "portfolioAction": "HOLD",
+    "trendBias": "Range",
+    "trendSummary": "Short-term tape and medium-term structure are fighting each other.",
+    "shortTermTrend": 0.134385,
+    "mediumTermTrend": -0.026896,
+    "modelName": "timesfm",
+    "setupLabel": "Watchlist only",
+    "convictionScore": 35,
+    "adjustedConvictionScore": 50,
+    "newsBias": "mixed",
+    "newsImpactScore": 0,
+    "communitySentimentScore": 1,
+    "communitySentimentLabel": "mixed",
+    "overallSentimentScore": 2,
+    "overallSentimentLabel": "mixed",
+    "confidenceAdjustment": 2,
+    "eventRisk": "low",
+    "riskRewardRatio": 0.03,
+    "expectedMoveLow": -0.047699,
+    "expectedMoveHigh": 0.049588,
+    "marketCap": 29019588215.85,
+    "averageVolume": 2626130,
+    "yearHigh": 474.03,
+    "yearLow": 169.54,
+    "analystTarget": 454.3,
+    "earningsDate": "2027-01-27",
+    "daysToEarnings": 42,
+    "timeframes": [
+      {
+        "label": "1D",
+        "horizonDays": 1,
+        "predictedReturn": 0.000945,
+        "targetClose": 230.33,
+        "confidenceBand": "highest",
+        "hitRate": 0.64,
+        "mae": 0.011
+      },
+      {
+        "label": "3D",
+        "horizonDays": 3,
+        "predictedReturn": 0.001559,
+        "targetClose": 230.47,
+        "confidenceBand": "moderate",
+        "hitRate": 0.57,
+        "mae": 0.018
+      },
+      {
+        "label": "5D",
+        "horizonDays": 5,
+        "predictedReturn": 0.002078,
+        "targetClose": 230.59,
+        "confidenceBand": "lower",
+        "hitRate": 0.52,
+        "mae": 0.024
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "bear",
+        "label": "Bear case",
+        "probability": 18,
+        "targetPrice": 218.35,
+        "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
+        "tone": "bear"
+      },
+      {
+        "id": "base",
+        "label": "Base case",
+        "probability": 64,
+        "targetPrice": 230.47,
+        "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
+        "tone": "base"
+      },
+      {
+        "id": "bull",
+        "label": "Bull case",
+        "probability": 18,
+        "targetPrice": 241.81,
+        "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
+        "tone": "bull"
+      }
+    ],
+    "reasons": [
+      {
+        "title": "Forecast median",
+        "body": "1D projects 230.33, 3D points toward 230.47, and 5D stretches toward 230.59.",
+        "tone": "forecast"
+      },
+      {
+        "title": "Price trend",
+        "body": "Price is +13.44% over 5D and -2.69% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "tone": "trend"
+      },
+      {
+        "title": "Headline and chatter",
+        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
+        "tone": "news"
+      },
+      {
+        "title": "Uncertainty and event risk",
+        "body": "The modeled move envelope spans about 9.73% top to bottom. Earnings are roughly 42 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
@@ -898,36 +841,176 @@
     "communityItems": [
       {
         "id": "community:3:twitter",
-        "ticker": "MRVL",
-        "title": "\"The AI bubble is about to pop\" Meanwhile, AI stocks: \u2022 $IREN -83% \u2022 $WYFI -81% \u2022 $CRDO -72% \u2022 $CRWV -71% \u2022 $NBIS -70% \u2022 $SNDK -70% \u2022 $ALAB -61% \u2022 $MRVL -52% \u2022 $BE -48% \u2022 $LITE -48% \u2022 $COHR -40% \u2022 $MU -36% \u2022 $AMD -36% \u2022 $AVGO -27%",
-        "summary": "\"The AI bubble is about to pop\" Meanwhile, AI stocks: \u2022 $IREN -83% \u2022 $WYFI -81% \u2022 $CRDO -72% \u2022 $CRWV -71% \u2022 $NBIS -70% \u2022 $SNDK -70% \u2022 $ALAB -61% \u2022 $MRVL -52% \u2022 $BE -48% \u2022 $LITE -48% \u2022 $COHR -40% \u2022 $MU -36% \u2022 $AMD -36% \u2022 $AVGO -27% X",
+        "ticker": "CLS",
+        "title": "Top 10 Stocks For 2026 $CLS $MU $AMD #investing #business #stocks https://t.co/cvDwRVe2ms",
+        "summary": "Top 10 Stocks For 2026 $CLS $MU $AMD #investing #business #stocks https://t.co/cvDwRVe2ms X",
         "source": "X",
         "sourceType": "twitter",
-        "publishedAt": "Mon, 14 Dec 2026 22:21:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2ZDhFQmtBUEpuSl9rdF9ma0Q1cXVQMS1MZEZBYzZUcU8tR0w1VEhUN2xrX2pPY0pTMDg2MXRVRnlrU1J5ZWU4b3F0VWJCLWdjNjhXRFBIaExETGhKbk1rZjJNNVFFeXM?oc=5",
-        "query": "MRVL stock site:reddit.com OR site:x.com OR site:twitter.com"
+        "publishedAt": "Wed, 07 Jan 2026 08:00:00 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82MFV1QmVmckplcXJWa1VLdlR1TlF6VVBzY1hlT3ZQWjRWM0VNM3Eyemt4SGxESFFHNkdLYXduX1NUQ0VHUTZzY3JaX3I0cnNNU0VackQxNTNyTV9nRmw1QWFWdw?oc=5",
+        "query": "CLS stock site:reddit.com OR site:x.com OR site:twitter.com"
       },
       {
-        "id": "community:0:twitter",
-        "ticker": "MRVL",
-        "title": "BOFA'S VIVEK ARYA UPGRADES MARVELL $MRVL TO BUY FROM NEUTRAL, ALONG WITH OPTICAL-PARTS MAKER COHERENT $COHR",
-        "summary": "BOFA'S VIVEK ARYA UPGRADES MARVELL $MRVL TO BUY FROM NEUTRAL, ALONG WITH OPTICAL-PARTS MAKER COHERENT $COHR X",
+        "id": "community:1:twitter",
+        "ticker": "CLS",
+        "title": "@PeterPrunt Stock blogger @PeterPrunt helped me slow down and focus better. His daily updates are practical. I\u2019ve made about $9,920 following him over the last few months $CLS $ASML #Stocks #DayTrading #SwingTrading",
+        "summary": "@PeterPrunt Stock blogger @PeterPrunt helped me slow down and focus better. His daily updates are practical. I\u2019ve made about $9,920 following him over the last few months $CLS $ASML #Stocks #DayTrading #SwingTrading X",
         "source": "X",
         "sourceType": "twitter",
-        "publishedAt": "Mon, 14 Dec 2026 11:21:25 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1xdXlqSm05aVhtQmZWRlI5RXFzVXN4NUswWTg3WlZOOFZMX1hhb0FybGJQVXNGQlY4V3E5akJPSnNiaEZrOGtOUXdWYWVmQTMwdVI3RUwzZms1VWFEcS1FY1plTQ?oc=5",
-        "query": "\"MRVL\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+        "publishedAt": "Thu, 10 Dec 2026 05:27:54 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVYWNxZ19pWVM2b09XTm9ZQUZkcHJwV01wd3BtOUhPT2tnaG5BNl96alFTVzZibnc0cHg5OVBjbnlmcmNuWGtPd2poSVVNQVJxdzJKdng3Ukd5SmhudkVmRTlSdHA1Zw?oc=5",
+        "query": "\"CLS\" stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
-      "headline": "HOLD MRVL today",
-      "predictedMove": "-0.25% next day toward $148.79, and -0.55% over 5D toward $148.34.",
-      "actionSummary": "Marvell Technology, Inc. screens as a hold today because the model stays bearish, the price trend reads range, news is mixed, and community chatter is positive. Overall sentiment reads mixed.",
+      "headline": "HOLD CLS today",
+      "predictedMove": "+0.09% next day toward $230.33, and +0.21% over 5D toward $230.59.",
+      "actionSummary": "Celestica, Inc. screens as a hold today because the model stays neutral, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
       "whyToday": [
-        "Prediction model: -0.25% next day toward $148.79, and -0.55% over 5D toward $148.34.",
-        "Price trend: Price trend is constructive, but not euphoric.",
+        "Prediction model: +0.09% next day toward $230.33, and +0.21% over 5D toward $230.59.",
+        "Price trend: Short-term tape and medium-term structure are fighting each other.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: positive from 2 Reddit/X search hit(s). Earnings are 79 day(s) away."
+        "Community tone: mixed from 2 Reddit/X search hit(s). Earnings are 42 day(s) away."
+      ]
+    }
+  },
+  {
+    "ticker": "DELL",
+    "companyName": "Dell Technologies Inc.",
+    "sector": "Technology",
+    "industry": "Computer Hardware",
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 322.7,
+    "entryPriceTarget": 322.1,
+    "stopPrice": 304.48,
+    "targetPrice": 324.41,
+    "bias": "bullish",
+    "basePredictedReturn": 0.005287,
+    "adjustedPredictedReturn": 0.005287,
+    "calibrationEnabled": false,
+    "calibrationModelVersion": null,
+    "calibrationStatus": "disabled",
+    "calibrationReasons": [],
+    "confidenceLabel": "medium",
+    "confidenceScore": 58,
+    "baseConfidenceScore": 58,
+    "signalDirection": "LONG",
+    "portfolioAction": "HOLD",
+    "trendBias": "Range",
+    "trendSummary": "Price trend is fragile and still leaning lower.",
+    "shortTermTrend": -0.088444,
+    "mediumTermTrend": -0.000279,
+    "modelName": "timesfm",
+    "setupLabel": "Existing position management",
+    "convictionScore": 35,
+    "adjustedConvictionScore": 58,
+    "newsBias": "mixed",
+    "newsImpactScore": 0,
+    "communitySentimentScore": 0,
+    "communitySentimentLabel": "mixed",
+    "overallSentimentScore": 1,
+    "overallSentimentLabel": "mixed",
+    "confidenceAdjustment": 0,
+    "eventRisk": "low",
+    "riskRewardRatio": 0.13,
+    "expectedMoveLow": -0.058112,
+    "expectedMoveHigh": 0.068687,
+    "marketCap": 201213833061.88,
+    "averageVolume": 7758280,
+    "yearHigh": 595.51,
+    "yearLow": 110.22,
+    "analystTarget": 477.24,
+    "earningsDate": "2027-02-25",
+    "daysToEarnings": 71,
+    "timeframes": [
+      {
+        "label": "1D",
+        "horizonDays": 1,
+        "predictedReturn": 0.005287,
+        "targetClose": 324.41,
+        "confidenceBand": "highest",
+        "hitRate": 0.64,
+        "mae": 0.011
+      },
+      {
+        "label": "3D",
+        "horizonDays": 3,
+        "predictedReturn": 0.008724,
+        "targetClose": 325.53,
+        "confidenceBand": "moderate",
+        "hitRate": 0.57,
+        "mae": 0.018
+      },
+      {
+        "label": "5D",
+        "horizonDays": 5,
+        "predictedReturn": 0.011632,
+        "targetClose": 326.48,
+        "confidenceBand": "lower",
+        "hitRate": 0.52,
+        "mae": 0.024
+      }
+    ],
+    "scenarios": [
+      {
+        "id": "bear",
+        "label": "Bear case",
+        "probability": 22,
+        "targetPrice": 302.72,
+        "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
+        "tone": "bear"
+      },
+      {
+        "id": "base",
+        "label": "Base case",
+        "probability": 60,
+        "targetPrice": 325.53,
+        "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
+        "tone": "base"
+      },
+      {
+        "id": "bull",
+        "label": "Bull case",
+        "probability": 18,
+        "targetPrice": 345.64,
+        "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
+        "tone": "bull"
+      }
+    ],
+    "reasons": [
+      {
+        "title": "Forecast median",
+        "body": "1D projects 324.41, 3D points toward 325.53, and 5D stretches toward 326.48.",
+        "tone": "forecast"
+      },
+      {
+        "title": "Price trend",
+        "body": "Price is -8.84% over 5D and -0.03% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "tone": "trend"
+      },
+      {
+        "title": "Headline and chatter",
+        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
+        "tone": "news"
+      },
+      {
+        "title": "Uncertainty and event risk",
+        "body": "The modeled move envelope spans about 12.68% top to bottom. Earnings are roughly 71 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "tone": "event"
+      }
+    ],
+    "newsItems": [],
+    "communityItems": [],
+    "aiSummary": {
+      "headline": "HOLD DELL today",
+      "predictedMove": "+0.53% next day toward $324.41, and +1.16% over 5D toward $326.48.",
+      "actionSummary": "Dell Technologies Inc. screens as a hold today because the model stays bullish, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
+      "whyToday": [
+        "Prediction model: +0.53% next day toward $324.41, and +1.16% over 5D toward $326.48.",
+        "Price trend: Price trend is fragile and still leaning lower.",
+        "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
+        "Community tone: mixed from 0 Reddit/X search hit(s). Earnings are 71 day(s) away."
       ]
     }
   },
@@ -936,15 +1019,15 @@
     "companyName": "Oracle Corporation",
     "sector": "Technology",
     "industry": "Software - Infrastructure",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 108.32,
-    "entryPriceTarget": 108.26,
-    "stopPrice": 103.72,
-    "targetPrice": 108.5,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 112.42,
+    "entryPriceTarget": 112.3,
+    "stopPrice": 107.78,
+    "targetPrice": 112.76,
     "bias": "bullish",
-    "basePredictedReturn": 0.001698,
-    "adjustedPredictedReturn": 0.001698,
+    "basePredictedReturn": 0.002997,
+    "adjustedPredictedReturn": 0.002997,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
@@ -956,8 +1039,8 @@
     "portfolioAction": "HOLD",
     "trendBias": "Range",
     "trendSummary": "Short-term tape and medium-term structure are fighting each other.",
-    "shortTermTrend": 0.114633,
-    "mediumTermTrend": -0.090436,
+    "shortTermTrend": 0.131555,
+    "mediumTermTrend": -0.022435,
     "modelName": "timesfm",
     "setupLabel": "Existing position management",
     "convictionScore": 35,
@@ -966,26 +1049,26 @@
     "newsImpactScore": 0,
     "communitySentimentScore": 2,
     "communitySentimentLabel": "positive",
-    "overallSentimentScore": 4,
+    "overallSentimentScore": 5,
     "overallSentimentLabel": "bullish",
     "confidenceAdjustment": 4,
     "eventRisk": "low",
-    "riskRewardRatio": 0.05,
-    "expectedMoveLow": -0.04337,
-    "expectedMoveHigh": 0.046767,
-    "marketCap": 337710134591.27,
-    "averageVolume": 36941500,
+    "riskRewardRatio": 0.1,
+    "expectedMoveLow": -0.042173,
+    "expectedMoveHigh": 0.048168,
+    "marketCap": 350492732822.63,
+    "averageVolume": 44107800,
     "yearHigh": 250.25,
     "yearLow": 92.27,
-    "analystTarget": 212.43,
+    "analystTarget": 204.36,
     "earningsDate": "2027-03-11",
-    "daysToEarnings": 86,
+    "daysToEarnings": 85,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": 0.001698,
-        "targetClose": 108.5,
+        "predictedReturn": 0.002997,
+        "targetClose": 112.76,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -993,8 +1076,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": 0.002802,
-        "targetClose": 108.62,
+        "predictedReturn": 0.004945,
+        "targetClose": 112.98,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -1002,8 +1085,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": 0.003737,
-        "targetClose": 108.73,
+        "predictedReturn": 0.006594,
+        "targetClose": 113.16,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -1014,7 +1097,7 @@
         "id": "bear",
         "label": "Bear case",
         "probability": 18,
-        "targetPrice": 103.27,
+        "targetPrice": 107.32,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
@@ -1022,7 +1105,7 @@
         "id": "base",
         "label": "Base case",
         "probability": 60,
-        "targetPrice": 108.62,
+        "targetPrice": 112.98,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
@@ -1030,7 +1113,7 @@
         "id": "bull",
         "label": "Bull case",
         "probability": 22,
-        "targetPrice": 113.51,
+        "targetPrice": 117.97,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -1038,12 +1121,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 108.50, 3D points toward 108.62, and 5D stretches toward 108.73.",
+        "body": "1D projects 112.76, 3D points toward 112.98, and 5D stretches toward 113.16.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is +11.46% over 5D and -9.04% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "body": "Price is +13.16% over 5D and -2.24% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -1053,7 +1136,7 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 9.01% top to bottom. Earnings are roughly 86 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 9.03% top to bottom. Earnings are roughly 85 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
@@ -1069,17 +1152,39 @@
         "publishedAt": "Mon, 14 Dec 2026 21:07:54 GMT",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rTHkyM29MVm1NVEhTYmpxOTdjWFhabHgwOFVwa0ZqaDNCNkVNZEk2NWhTZmdyX1U0ajBEZVFmNVo0a2xxQUt1N3hRbm9SLXo4a19EcTdWQ1V5cDJKUmhFTmZJUldHUQ?oc=5",
         "query": "ORCL stock site:reddit.com OR site:x.com OR site:twitter.com"
+      },
+      {
+        "id": "community:1:twitter",
+        "ticker": "ORCL",
+        "title": "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap. We believe this will be a key determinant of sentiment ar",
+        "summary": "Keep watching emotion and sentiment. Tomorrow, Oracle, $ORCL, will report earnings with a massive implied move of +/- 15%, likely moving hundreds of billions of dollars worth of S&P 500 market cap. We believe this will be a key determinant of sentiment ar X",
+        "source": "X",
+        "sourceType": "twitter",
+        "publishedAt": "Sun, 13 Dec 2026 17:54:58 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAtdGRVVWg1T2I3YTd1ZnZRUnowb0I5SUVRUm5sOUE4ZHZlc1Q0SWJrclZtRHJkeGI4MmlUOXhMUG5maUhVRzdYTnVTX0VpeHJDMzV4MFNpSFd1WlAtTFQ5NGFvdmQ3Zw?oc=5",
+        "query": "\"ORCL\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+      },
+      {
+        "id": "community:2:twitter",
+        "ticker": "ORCL",
+        "title": "$ORCL - ORACLE SHARES UP 5.6% AHEAD OF RESULTS AFTER MARKET CLOSE",
+        "summary": "$ORCL - ORACLE SHARES UP 5.6% AHEAD OF RESULTS AFTER MARKET CLOSE X",
+        "source": "X",
+        "sourceType": "twitter",
+        "publishedAt": "Mon, 14 Dec 2026 14:48:09 GMT",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE51QXBleExjVE80OFFaZFY3VU12QVBucGprT3dTV1RVdUFITElDZXBsRmFqWXJwaWJVMVlPUWxNZGcydW9sT25oWTVWVnJ5RlpBQm1JMmFjVDhXUW1HVGc?oc=5",
+        "query": "\"ORCL\" stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
       "headline": "HOLD ORCL today",
-      "predictedMove": "+0.17% next day toward $108.50, and +0.37% over 5D toward $108.73.",
+      "predictedMove": "+0.30% next day toward $112.76, and +0.66% over 5D toward $113.16.",
       "actionSummary": "Oracle Corporation screens as a hold today because the model stays bullish, the price trend reads range, news is mixed, and community chatter is positive. Overall sentiment reads bullish.",
       "whyToday": [
-        "Prediction model: +0.17% next day toward $108.50, and +0.37% over 5D toward $108.73.",
+        "Prediction model: +0.30% next day toward $112.76, and +0.66% over 5D toward $113.16.",
         "Price trend: Short-term tape and medium-term structure are fighting each other.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: positive from 1 Reddit/X search hit(s). Earnings are 86 day(s) away."
+        "Community tone: positive from 3 Reddit/X search hit(s). Earnings are 85 day(s) away."
       ]
     }
   },
@@ -1088,32 +1193,32 @@
     "companyName": "Super Micro Computer, Inc.",
     "sector": "Technology",
     "industry": "Computer Hardware",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 21.09,
-    "entryPriceTarget": 20.99,
-    "stopPrice": 19.15,
-    "targetPrice": 20.8,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 23.04,
+    "entryPriceTarget": 22.97,
+    "stopPrice": 21.36,
+    "targetPrice": 22.85,
     "bias": "bearish",
-    "basePredictedReturn": -0.013731,
-    "adjustedPredictedReturn": -0.013731,
+    "basePredictedReturn": -0.008176,
+    "adjustedPredictedReturn": -0.008176,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
-    "confidenceLabel": "high",
-    "confidenceScore": 68,
-    "baseConfidenceScore": 68,
+    "confidenceLabel": "medium",
+    "confidenceScore": 58,
+    "baseConfidenceScore": 58,
     "signalDirection": "SHORT",
     "portfolioAction": "HOLD",
     "trendBias": "Downtrend",
     "trendSummary": "Price trend is weakening across both short and medium windows.",
-    "shortTermTrend": -0.055953,
-    "mediumTermTrend": -0.157411,
+    "shortTermTrend": -0.034772,
+    "mediumTermTrend": -0.045567,
     "modelName": "timesfm",
     "setupLabel": "Watchlist only",
     "convictionScore": 35,
-    "adjustedConvictionScore": 68,
+    "adjustedConvictionScore": 58,
     "newsBias": "mixed",
     "newsImpactScore": 0,
     "communitySentimentScore": 0,
@@ -1122,22 +1227,22 @@
     "overallSentimentLabel": "bearish",
     "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.1,
-    "expectedMoveLow": -0.096373,
-    "expectedMoveHigh": 0.068911,
-    "marketCap": 13903105270.62,
-    "averageVolume": 33142190,
+    "riskRewardRatio": 0.07,
+    "expectedMoveLow": -0.0759,
+    "expectedMoveHigh": 0.059548,
+    "marketCap": 15188599139.22,
+    "averageVolume": 32314950,
     "yearHigh": 51.4,
     "yearLow": 19.48,
     "analystTarget": 43.6,
     "earningsDate": "2027-02-02",
-    "daysToEarnings": 49,
+    "daysToEarnings": 48,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": -0.013731,
-        "targetClose": 20.8,
+        "predictedReturn": -0.008176,
+        "targetClose": 22.85,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -1145,8 +1250,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": -0.022656,
-        "targetClose": 20.62,
+        "predictedReturn": -0.013491,
+        "targetClose": 22.73,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -1154,8 +1259,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": -0.030208,
-        "targetClose": 20.46,
+        "predictedReturn": -0.017988,
+        "targetClose": 22.63,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -1165,24 +1270,24 @@
       {
         "id": "bear",
         "label": "Bear case",
-        "probability": 24,
-        "targetPrice": 18.97,
+        "probability": 18,
+        "targetPrice": 21.19,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
       {
         "id": "base",
         "label": "Base case",
-        "probability": 66,
-        "targetPrice": 20.62,
+        "probability": 60,
+        "targetPrice": 22.73,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
       {
         "id": "bull",
         "label": "Bull case",
-        "probability": 10,
-        "targetPrice": 22.59,
+        "probability": 22,
+        "targetPrice": 24.45,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -1190,12 +1295,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 20.80, 3D points toward 20.62, and 5D stretches toward 20.46.",
+        "body": "1D projects 22.85, 3D points toward 22.73, and 5D stretches toward 22.63.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is -5.60% over 5D and -15.74% over 20D. Current structural read is downtrend, which is why the model is not working in a vacuum.",
+        "body": "Price is -3.48% over 5D and -4.56% over 20D. Current structural read is downtrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -1205,7 +1310,7 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 16.53% top to bottom. Earnings are roughly 49 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 13.54% top to bottom. Earnings are roughly 48 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
@@ -1220,18 +1325,18 @@
         "sourceType": "twitter",
         "publishedAt": "Wed, 12 Aug 2026 07:00:00 GMT",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE16OWlRWHkta0N2SmJzQnBtSkJnbVJ3cG9QcFY4TWFFQmJMNURaS1NfN3NidnlxdUoxUDFOZWFoaDlobXpHNXItN3VhUXZkdWJ4ZnI2dXpyd2dQb3o4eGxwdFluOA?oc=5",
-        "query": "\"SMCI\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+        "query": "SMCI stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
       "headline": "HOLD SMCI today",
-      "predictedMove": "-1.37% next day toward $20.80, and -3.02% over 5D toward $20.46.",
+      "predictedMove": "-0.82% next day toward $22.85, and -1.80% over 5D toward $22.63.",
       "actionSummary": "Super Micro Computer, Inc. screens as a hold today because the model stays bearish, the price trend reads downtrend, news is mixed, and community chatter is mixed. Overall sentiment reads bearish.",
       "whyToday": [
-        "Prediction model: -1.37% next day toward $20.80, and -3.02% over 5D toward $20.46.",
+        "Prediction model: -0.82% next day toward $22.85, and -1.80% over 5D toward $22.63.",
         "Price trend: Price trend is weakening across both short and medium windows.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 49 day(s) away."
+        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 48 day(s) away."
       ]
     }
   },
@@ -1240,15 +1345,15 @@
     "companyName": "Space Exploration Technologies ",
     "sector": "Industrials",
     "industry": "Aerospace & Defense",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 149.25,
-    "entryPriceTarget": 148.82,
-    "stopPrice": 142.65,
-    "targetPrice": 150.5,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 147.21,
+    "entryPriceTarget": 146.81,
+    "stopPrice": 140.65,
+    "targetPrice": 148.36,
     "bias": "bullish",
-    "basePredictedReturn": 0.008318,
-    "adjustedPredictedReturn": 0.008318,
+    "basePredictedReturn": 0.007749,
+    "adjustedPredictedReturn": 0.007749,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
@@ -1259,9 +1364,9 @@
     "signalDirection": "LONG",
     "portfolioAction": "HOLD",
     "trendBias": "Uptrend",
-    "trendSummary": "Price trend is rising cleanly across both short and medium windows.",
-    "shortTermTrend": 0.104492,
-    "mediumTermTrend": 0.086561,
+    "trendSummary": "Price trend is constructive, but not euphoric.",
+    "shortTermTrend": 0.066894,
+    "mediumTermTrend": 0.038885,
     "modelName": "timesfm",
     "setupLabel": "Existing position management",
     "convictionScore": 35,
@@ -1274,22 +1379,22 @@
     "overallSentimentLabel": "bullish",
     "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.27,
-    "expectedMoveLow": -0.04521,
-    "expectedMoveHigh": 0.061846,
-    "marketCap": 2026973758568.25,
-    "averageVolume": 99434180,
+    "riskRewardRatio": 0.25,
+    "expectedMoveLow": -0.045586,
+    "expectedMoveHigh": 0.061084,
+    "marketCap": 1999268479783.35,
+    "averageVolume": 101421540,
     "yearHigh": 225.64,
     "yearLow": 104.83,
     "analystTarget": 252.42,
     "earningsDate": "2027-02-09",
-    "daysToEarnings": 56,
+    "daysToEarnings": 55,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": 0.008318,
-        "targetClose": 150.5,
+        "predictedReturn": 0.007749,
+        "targetClose": 148.36,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -1297,8 +1402,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": 0.013725,
-        "targetClose": 151.31,
+        "predictedReturn": 0.012786,
+        "targetClose": 149.1,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -1306,8 +1411,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": 0.0183,
-        "targetClose": 152.01,
+        "predictedReturn": 0.017048,
+        "targetClose": 149.74,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -1318,7 +1423,7 @@
         "id": "bear",
         "label": "Bear case",
         "probability": 22,
-        "targetPrice": 142.01,
+        "targetPrice": 140.01,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
@@ -1326,7 +1431,7 @@
         "id": "base",
         "label": "Base case",
         "probability": 60,
-        "targetPrice": 151.31,
+        "targetPrice": 149.1,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
@@ -1334,7 +1439,7 @@
         "id": "bull",
         "label": "Bull case",
         "probability": 18,
-        "targetPrice": 158.77,
+        "targetPrice": 156.48,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -1342,12 +1447,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 150.50, 3D points toward 151.31, and 5D stretches toward 152.01.",
+        "body": "1D projects 148.36, 3D points toward 149.10, and 5D stretches toward 149.74.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is +10.45% over 5D and +8.66% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
+        "body": "Price is +6.69% over 5D and +3.89% over 20D. Current structural read is uptrend, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -1357,7 +1462,7 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 10.71% top to bottom. Earnings are roughly 56 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 10.67% top to bottom. Earnings are roughly 55 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
@@ -1373,28 +1478,17 @@
         "publishedAt": "Mon, 14 Dec 2026 14:17:08 GMT",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE00blBKdFBKZUJSQWozQXBPaWhUclg2b25fQUQ1MTIxcXJwTkN4eEFLYS1kaDhEandUZV9UNElJb0tsaXZ5cENJWVNuODVLSHBYQTdJZFpISnRvVkc0dWR0TEpoRQ?oc=5",
         "query": "SPCX stock site:reddit.com OR site:x.com OR site:twitter.com"
-      },
-      {
-        "id": "community:1:twitter",
-        "ticker": "SPCX",
-        "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX $SPCX shares.",
-        "summary": "JUST IN: \ud83c\uddfa\ud83c\uddf8 US Treasury announces Trump Accounts have received their first SpaceX $SPCX shares. X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Mon, 14 Dec 2026 14:17:32 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50eXN3c01iVUJ2MGJqSy1zbklKbXZOaFJwNm5uS0RmSGdNWVZ0bDVtRDl1WlpUdDBLa25Kc2dWaWVYVnlTNUN0YWlWcHhWal9KS1BBTUhBMFY2alZOTW9SZVVB?oc=5",
-        "query": "SPCX stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
       "headline": "HOLD SPCX today",
-      "predictedMove": "+0.83% next day toward $150.50, and +1.83% over 5D toward $152.01.",
+      "predictedMove": "+0.77% next day toward $148.36, and +1.70% over 5D toward $149.74.",
       "actionSummary": "Space Exploration Technologies  screens as a hold today because the model stays bullish, the price trend reads uptrend, news is mixed, and community chatter is mixed. Overall sentiment reads bullish.",
       "whyToday": [
-        "Prediction model: +0.83% next day toward $150.50, and +1.83% over 5D toward $152.01.",
-        "Price trend: Price trend is rising cleanly across both short and medium windows.",
+        "Prediction model: +0.77% next day toward $148.36, and +1.70% over 5D toward $149.74.",
+        "Price trend: Price trend is constructive, but not euphoric.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 2 Reddit/X search hit(s). Earnings are 56 day(s) away."
+        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 55 day(s) away."
       ]
     }
   },
@@ -1403,56 +1497,56 @@
     "companyName": "Symbotic Inc.",
     "sector": "Industrials",
     "industry": "Specialty Industrial Machinery",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 31.94,
-    "entryPriceTarget": 31.94,
-    "stopPrice": 30.88,
-    "targetPrice": 31.94,
-    "bias": "neutral",
-    "basePredictedReturn": 0.000146,
-    "adjustedPredictedReturn": 0.000146,
+    "asOfDate": "2026-12-16",
+    "targetDate": "2026-12-17",
+    "currentPrice": 31.41,
+    "entryPriceTarget": 31.38,
+    "stopPrice": 30.21,
+    "targetPrice": 31.49,
+    "bias": "bullish",
+    "basePredictedReturn": 0.00252,
+    "adjustedPredictedReturn": 0.00252,
     "calibrationEnabled": false,
     "calibrationModelVersion": null,
     "calibrationStatus": "disabled",
     "calibrationReasons": [],
-    "confidenceLabel": "low",
-    "confidenceScore": 48,
-    "baseConfidenceScore": 48,
-    "signalDirection": "FLAT",
+    "confidenceLabel": "medium",
+    "confidenceScore": 58,
+    "baseConfidenceScore": 58,
+    "signalDirection": "LONG",
     "portfolioAction": "HOLD",
     "trendBias": "Range",
     "trendSummary": "Price trend is weakening across both short and medium windows.",
-    "shortTermTrend": -0.126129,
-    "mediumTermTrend": -0.068261,
+    "shortTermTrend": -0.117449,
+    "mediumTermTrend": -0.049909,
     "modelName": "timesfm",
     "setupLabel": "Existing position management",
     "convictionScore": 35,
-    "adjustedConvictionScore": 48,
+    "adjustedConvictionScore": 58,
     "newsBias": "mixed",
     "newsImpactScore": 0,
     "communitySentimentScore": 0,
     "communitySentimentLabel": "mixed",
-    "overallSentimentScore": -2,
+    "overallSentimentScore": 0,
     "overallSentimentLabel": "mixed",
     "confidenceAdjustment": 0,
     "eventRisk": "low",
-    "riskRewardRatio": 0.0,
-    "expectedMoveLow": -0.033855,
-    "expectedMoveHigh": 0.034146,
-    "marketCap": 4177468219.07,
-    "averageVolume": 3133430,
+    "riskRewardRatio": 0.09,
+    "expectedMoveLow": -0.038963,
+    "expectedMoveHigh": 0.044002,
+    "marketCap": 4108148839.37,
+    "averageVolume": 3276230,
     "yearHigh": 73.97,
     "yearLow": 30.33,
-    "analystTarget": 56.15,
+    "analystTarget": 55.78,
     "earningsDate": "2027-02-01",
-    "daysToEarnings": 48,
+    "daysToEarnings": 47,
     "timeframes": [
       {
         "label": "1D",
         "horizonDays": 1,
-        "predictedReturn": 0.000146,
-        "targetClose": 31.94,
+        "predictedReturn": 0.00252,
+        "targetClose": 31.49,
         "confidenceBand": "highest",
         "hitRate": 0.64,
         "mae": 0.011
@@ -1460,8 +1554,8 @@
       {
         "label": "3D",
         "horizonDays": 3,
-        "predictedReturn": 0.00024,
-        "targetClose": 31.95,
+        "predictedReturn": 0.004157,
+        "targetClose": 31.54,
         "confidenceBand": "moderate",
         "hitRate": 0.57,
         "mae": 0.018
@@ -1469,8 +1563,8 @@
       {
         "label": "5D",
         "horizonDays": 5,
-        "predictedReturn": 0.00032,
-        "targetClose": 31.95,
+        "predictedReturn": 0.005543,
+        "targetClose": 31.58,
         "confidenceBand": "lower",
         "hitRate": 0.52,
         "mae": 0.024
@@ -1480,16 +1574,16 @@
       {
         "id": "bear",
         "label": "Bear case",
-        "probability": 18,
-        "targetPrice": 30.77,
+        "probability": 22,
+        "targetPrice": 30.09,
         "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
         "tone": "bear"
       },
       {
         "id": "base",
         "label": "Base case",
-        "probability": 64,
-        "targetPrice": 31.95,
+        "probability": 60,
+        "targetPrice": 31.54,
         "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
         "tone": "base"
       },
@@ -1497,7 +1591,7 @@
         "id": "bull",
         "label": "Bull case",
         "probability": 18,
-        "targetPrice": 33.05,
+        "targetPrice": 32.82,
         "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
         "tone": "bull"
       }
@@ -1505,12 +1599,12 @@
     "reasons": [
       {
         "title": "Forecast median",
-        "body": "1D projects 31.94, 3D points toward 31.95, and 5D stretches toward 31.95.",
+        "body": "1D projects 31.49, 3D points toward 31.54, and 5D stretches toward 31.58.",
         "tone": "forecast"
       },
       {
         "title": "Price trend",
-        "body": "Price is -12.61% over 5D and -6.83% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
+        "body": "Price is -11.74% over 5D and -4.99% over 20D. Current structural read is range, which is why the model is not working in a vacuum.",
         "tone": "trend"
       },
       {
@@ -1520,14 +1614,14 @@
       },
       {
         "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 6.80% top to bottom. Earnings are roughly 48 day(s) out, so event risk stays on the board. Current event-risk state is low.",
+        "body": "The modeled move envelope spans about 8.30% top to bottom. Earnings are roughly 47 day(s) out, so event risk stays on the board. Current event-risk state is low.",
         "tone": "event"
       }
     ],
     "newsItems": [],
     "communityItems": [
       {
-        "id": "community:2:twitter",
+        "id": "community:3:twitter",
         "ticker": "SYM",
         "title": "NEW: SoftBank is selling >$350 million in Symbotic shares to raise cash. $SYM is a third below where SoftBank sold a year ago. Last week, The Bear Cave wrote that SoftBank's reliance on borrowing \"could eventually force aggressive liquidations.\" Is Arm nex",
         "summary": "NEW: SoftBank is selling >$350 million in Symbotic shares to raise cash. $SYM is a third below where SoftBank sold a year ago. Last week, The Bear Cave wrote that SoftBank's reliance on borrowing \"could eventually force aggressive liquidations.\" Is Arm nex X",
@@ -1535,170 +1629,18 @@
         "sourceType": "twitter",
         "publishedAt": "Thu, 10 Dec 2026 14:34:44 GMT",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mbHJfSmt2MUgtVnpwM3pkUWZvbnpqbnJGX2RwVlc5MWU0bGNtTEFBOE1YQlRrcFFTLXljYUgySjdrR3paUy1yaVNuR1NLSGFWRXFoU1VYWHQzUlZKQ05QWUY0UQ?oc=5",
-        "query": "\"SYM\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+        "query": "SYM stock site:reddit.com OR site:x.com OR site:twitter.com"
       }
     ],
     "aiSummary": {
       "headline": "HOLD SYM today",
-      "predictedMove": "+0.01% next day toward $31.94, and +0.03% over 5D toward $31.95.",
-      "actionSummary": "Symbotic Inc. screens as a hold today because the model stays neutral, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
+      "predictedMove": "+0.25% next day toward $31.49, and +0.55% over 5D toward $31.58.",
+      "actionSummary": "Symbotic Inc. screens as a hold today because the model stays bullish, the price trend reads range, news is mixed, and community chatter is mixed. Overall sentiment reads mixed.",
       "whyToday": [
-        "Prediction model: +0.01% next day toward $31.94, and +0.03% over 5D toward $31.95.",
+        "Prediction model: +0.25% next day toward $31.49, and +0.55% over 5D toward $31.58.",
         "Price trend: Price trend is weakening across both short and medium windows.",
         "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 48 day(s) away."
-      ]
-    }
-  },
-  {
-    "ticker": "VRT",
-    "companyName": "Vertiv Holdings, LLC",
-    "sector": "Industrials",
-    "industry": "Electrical Equipment & Parts",
-    "asOfDate": "2026-12-15",
-    "targetDate": "2026-12-16",
-    "currentPrice": 168.22,
-    "entryPriceTarget": 167.49,
-    "stopPrice": 155.85,
-    "targetPrice": 166.14,
-    "bias": "bearish",
-    "basePredictedReturn": -0.012444,
-    "adjustedPredictedReturn": -0.012444,
-    "calibrationEnabled": false,
-    "calibrationModelVersion": null,
-    "calibrationStatus": "disabled",
-    "calibrationReasons": [],
-    "confidenceLabel": "high",
-    "confidenceScore": 68,
-    "baseConfidenceScore": 68,
-    "signalDirection": "SHORT",
-    "portfolioAction": "HOLD",
-    "trendBias": "Downtrend",
-    "trendSummary": "Price trend is weakening across both short and medium windows.",
-    "shortTermTrend": -0.059435,
-    "mediumTermTrend": -0.107912,
-    "modelName": "timesfm",
-    "setupLabel": "Watchlist only",
-    "convictionScore": 35,
-    "adjustedConvictionScore": 68,
-    "newsBias": "mixed",
-    "newsImpactScore": 0,
-    "communitySentimentScore": 0,
-    "communitySentimentLabel": "mixed",
-    "overallSentimentScore": -4,
-    "overallSentimentLabel": "bearish",
-    "confidenceAdjustment": 0,
-    "eventRisk": "low",
-    "riskRewardRatio": 0.12,
-    "expectedMoveLow": -0.076377,
-    "expectedMoveHigh": 0.051489,
-    "marketCap": 64774864490.66,
-    "averageVolume": 5291170,
-    "yearHigh": 379.93,
-    "yearLow": 147.82,
-    "analystTarget": 315.59,
-    "earningsDate": "2027-02-10",
-    "daysToEarnings": 57,
-    "timeframes": [
-      {
-        "label": "1D",
-        "horizonDays": 1,
-        "predictedReturn": -0.012444,
-        "targetClose": 166.14,
-        "confidenceBand": "highest",
-        "hitRate": 0.64,
-        "mae": 0.011
-      },
-      {
-        "label": "3D",
-        "horizonDays": 3,
-        "predictedReturn": -0.020533,
-        "targetClose": 164.8,
-        "confidenceBand": "moderate",
-        "hitRate": 0.57,
-        "mae": 0.018
-      },
-      {
-        "label": "5D",
-        "horizonDays": 5,
-        "predictedReturn": -0.027377,
-        "targetClose": 163.68,
-        "confidenceBand": "lower",
-        "hitRate": 0.52,
-        "mae": 0.024
-      }
-    ],
-    "scenarios": [
-      {
-        "id": "bear",
-        "label": "Bear case",
-        "probability": 24,
-        "targetPrice": 154.66,
-        "summary": "Headline pressure or weak tape drags price toward the lower end of the modeled range.",
-        "tone": "bear"
-      },
-      {
-        "id": "base",
-        "label": "Base case",
-        "probability": 66,
-        "targetPrice": 164.8,
-        "summary": "The core forecast path holds, with price tracking the model without needing hero-level momentum.",
-        "tone": "base"
-      },
-      {
-        "id": "bull",
-        "label": "Bull case",
-        "probability": 10,
-        "targetPrice": 177.11,
-        "summary": "Supportive tape plus clean news follow-through lets the setup stretch toward the upper band.",
-        "tone": "bull"
-      }
-    ],
-    "reasons": [
-      {
-        "title": "Forecast median",
-        "body": "1D projects 166.14, 3D points toward 164.80, and 5D stretches toward 163.68.",
-        "tone": "forecast"
-      },
-      {
-        "title": "Price trend",
-        "body": "Price is -5.94% over 5D and -10.79% over 20D. Current structural read is downtrend, which is why the model is not working in a vacuum.",
-        "tone": "trend"
-      },
-      {
-        "title": "Headline and chatter",
-        "body": "Current headline read is mixed, while community chatter reads mixed. That overlay does not retrain the model, but it absolutely changes how much trust to give the setup today.",
-        "tone": "news"
-      },
-      {
-        "title": "Uncertainty and event risk",
-        "body": "The modeled move envelope spans about 12.79% top to bottom. Earnings are roughly 57 day(s) out, so event risk stays on the board. Current event-risk state is low.",
-        "tone": "event"
-      }
-    ],
-    "newsItems": [],
-    "communityItems": [
-      {
-        "id": "community:2:twitter",
-        "ticker": "VRT",
-        "title": "$VRT CRUSHED THEIR Q3 EARNINGS \u2022 Revenue $4.3B vs Est. $3.8B \u2022 EPS $2.21 vs Est. $1.82 \u2022 FCF $652M vs Est. $373M Q4 Guidance \u2022 Revenue $4.4B vs Est. $4.3B \u2022 EPS $2.26 vs Est. $2.21 Vertiv says \u201cwe are in the middle of the largest infrastructure b",
-        "summary": "$VRT CRUSHED THEIR Q3 EARNINGS \u2022 Revenue $4.3B vs Est. $3.8B \u2022 EPS $2.21 vs Est. $1.82 \u2022 FCF $652M vs Est. $373M Q4 Guidance \u2022 Revenue $4.4B vs Est. $4.3B \u2022 EPS $2.26 vs Est. $2.21 Vertiv says \u201cwe are in the middle of the largest infrastructure b X",
-        "source": "X",
-        "sourceType": "twitter",
-        "publishedAt": "Wed, 28 Oct 2026 07:00:00 GMT",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FdERHWi1UMFZLVWpraXpvRjJUYTJEWm5EcUQ0Qms5eFdEYUZUa3JBZjNjaVY2dGMtb0xvdi1Xd3pwQUx2Sjc3NWV6aWFnVlRjTXdSbVloMXB0VnNlUnowREN2RURZZw?oc=5",
-        "query": "VRT stock site:reddit.com OR site:x.com OR site:twitter.com"
-      }
-    ],
-    "aiSummary": {
-      "headline": "HOLD VRT today",
-      "predictedMove": "-1.24% next day toward $166.14, and -2.74% over 5D toward $163.68.",
-      "actionSummary": "Vertiv Holdings, LLC screens as a hold today because the model stays bearish, the price trend reads downtrend, news is mixed, and community chatter is mixed. Overall sentiment reads bearish.",
-      "whyToday": [
-        "Prediction model: -1.24% next day toward $166.14, and -2.74% over 5D toward $163.68.",
-        "Price trend: Price trend is weakening across both short and medium windows.",
-        "News flow: mixed across 0 recent headline(s), with current event risk marked low.",
-        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 57 day(s) away."
+        "Community tone: mixed from 1 Reddit/X search hit(s). Earnings are 47 day(s) away."
       ]
     }
   }
