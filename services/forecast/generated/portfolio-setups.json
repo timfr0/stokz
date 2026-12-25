@@ -1,8 +1,8 @@
 [
   {
     "ticker": "ANET",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 234.54,
     "current_price": 234.54,
     "target_close": 235.9108,
@@ -31,7 +31,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -40,7 +40,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -49,7 +49,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": 0.005828,
@@ -62,16 +62,16 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "ANET",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": 0.005828,
       "baseline_return": 0.0131,
       "realized_volatility": 0.0389,
       "short_trend": 0.067692,
       "medium_trend": 0.430209,
-      "days_to_earnings": 47,
+      "days_to_earnings": 46,
       "news_score": 0,
-      "community_score": 1,
+      "community_score": 4,
       "news_count": 0,
       "community_count": 3,
       "event_risk": "low",
@@ -79,7 +79,7 @@
       "predicted_direction": "bullish",
       "direction_score": 1,
       "news_bias": "mixed",
-      "community_label": "mixed"
+      "community_label": "positive"
     },
     "metadata_json": {
       "history_points": 179,
@@ -92,17 +92,6 @@
         "news_items": [],
         "community_items": [
           {
-            "id": "community:0:twitter",
-            "ticker": "ANET",
-            "title": "JUST IN: JPMorgan names its top 10 tech stock picks for 2027, and Nvidia ($NVDA) isn't on the list. $KLAC $240 PT (+70%) $AVGO $600 PT (+66%) $ADSK $336 PT (+54%) $MSFT $625 PT (+48%) $PLTR $262 PT (+43%) $SNPS $600 PT (+33%) $ANET $2",
-            "summary": "JUST IN: JPMorgan names its top 10 tech stock picks for 2027, and Nvidia ($NVDA) isn't on the list. $KLAC $240 PT (+70%) $AVGO $600 PT (+66%) $ADSK $336 PT (+54%) $MSFT $625 PT (+48%) $PLTR $262 PT (+43%) $SNPS $600 PT (+33%) $ANET $2 X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Mon, 21 Dec 2026 00:48:15 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QRlRoSXF4X2ZHY3lueG5HanhnbEhhU0dqUFItTU50cDFoYWFyYWpYcDBzSktLMmtvWFJYLWJNMEtVSjlvb1hKTk9sc0lHTHJYeW4xamN4XzdsTTJndkI0SDRYdC0?oc=5",
-            "query": "ANET stock site:reddit.com OR site:x.com OR site:twitter.com"
-          },
-          {
             "id": "community:1:twitter",
             "ticker": "ANET",
             "title": "All these stocks hit new 52 WEEK HIGHS at some point today Disney $DIS Cisco $CSCO Arista Networks $ANET Fortinet $FTNT Relay Therapeutics $RLAY Rubrik $RBRK Welltower $WELL American Healthcare REIT $AHR American Tower $AMT Concentra",
@@ -111,10 +100,10 @@
             "sourceType": "twitter",
             "publishedAt": "Wed, 23 Dec 2026 20:08:13 GMT",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8zcmRtak5oWXpjZF9weFNCMnRLc2w5X0lFTFJESjJWeG5qZzZqUzJfVGhiTGNHblZuR1VyY3pMNnZScVdsRndaQVlMcW1hV09zM0xSQTJBWFVBUnh4UnF5eFcxYw?oc=5",
-            "query": "ANET stock site:reddit.com OR site:x.com OR site:twitter.com"
+            "query": "\"ANET\" stock site:reddit.com OR site:x.com OR site:twitter.com"
           },
           {
-            "id": "community:3:twitter",
+            "id": "community:2:twitter",
             "ticker": "ANET",
             "title": "All these stocks hit new 52 WEEK HIGHS at some point today Arista Networks $ANET SentinelOne $S SailPoint $SAIL Cloudflare $NET Zeta Global $ZETA Relay Therapeutics $RLAY Ralliant $RAL Alkermes $ALKS American Healthcare REIT $AHR Hinge H",
             "summary": "All these stocks hit new 52 WEEK HIGHS at some point today Arista Networks $ANET SentinelOne $S SailPoint $SAIL Cloudflare $NET Zeta Global $ZETA Relay Therapeutics $RLAY Ralliant $RAL Alkermes $ALKS American Healthcare REIT $AHR Hinge H X",
@@ -123,14 +112,25 @@
             "publishedAt": "Mon, 21 Dec 2026 20:15:24 GMT",
             "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ZVzYyNVphSWltdkNuWVFTc1lDaWtLVDRyM0kyaEl6VGdJbzlPdzZESUc4UFRrekl1bVFWVDVudVJHRFN3TmFwNzhfSzREdWY2bVNGZElIem4ya2ZJVEtRTmJFTQ?oc=5",
             "query": "\"ANET\" stock site:reddit.com OR site:x.com OR site:twitter.com"
+          },
+          {
+            "id": "community:3:twitter",
+            "ticker": "ANET",
+            "title": "$ANET rallied to record highs following its second-quarter earnings. The stock has since given up most of its gains. @NPetallides goes through the report and new milestones for the company, including record revenue above $3 billion. For more market news, t",
+            "summary": "$ANET rallied to record highs following its second-quarter earnings. The stock has since given up most of its gains. @NPetallides goes through the report and new milestones for the company, including record revenue above $3 billion. For more market news, t X",
+            "source": "X",
+            "sourceType": "twitter",
+            "publishedAt": "Wed, 05 Aug 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nNnh5VEVlbUd6OGZSSTRZMlJYSEFjS1A0LTBQbEZSRi1rZlpUa1MxdlhpZGlYUEV2ZlBUOUplZktPRnFJbnB1SDBPVTFBeUQ0a1BteThmOG5iX2tnMWVYQkV5Ui1aMXM3Y0xsNVFLZw?oc=5",
+            "query": "\"ANET\" stock site:reddit.com OR site:x.com OR site:twitter.com"
           }
         ],
         "news_score": 0,
-        "community_score": 1,
+        "community_score": 4,
         "news_bias": "mixed",
-        "community_label": "mixed",
+        "community_label": "positive",
         "earnings_date": "2027-02-09",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "event_risk": "low"
       },
       "owns_position": false,
@@ -139,8 +139,8 @@
   },
   {
     "ticker": "AMD",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 481.1,
     "current_price": 481.1,
     "target_close": 479.7322,
@@ -169,7 +169,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -178,7 +178,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -187,7 +187,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.002847,
@@ -200,18 +200,18 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "AMD",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.002847,
       "baseline_return": -0.010558,
       "realized_volatility": 0.052787,
       "short_trend": -0.051422,
       "medium_trend": 0.184888,
-      "days_to_earnings": 40,
+      "days_to_earnings": 39,
       "news_score": 0,
       "community_score": 0,
       "news_count": 0,
-      "community_count": 2,
+      "community_count": 0,
       "event_risk": "low",
       "event_risk_score": 0,
       "predicted_direction": "bearish",
@@ -228,36 +228,13 @@
       "current_price": 481.1000061035156,
       "research_context": {
         "news_items": [],
-        "community_items": [
-          {
-            "id": "community:0:twitter",
-            "ticker": "AMD",
-            "title": "\ud83d\udea8JUST IN: US tech stocks are FALLING in premarket, led by chipmakers, after Congress voted to tighten AI chip exports to China. $MRVL: -5.3% $ARM: -4.6% $LRCX: -4.6% $AMD: -4.5% $AMAT: -4.2% $KLAC: -4.0% $NVDA: -3.9% $AMAT: -3.9% $AVGO: -3.",
-            "summary": "\ud83d\udea8JUST IN: US tech stocks are FALLING in premarket, led by chipmakers, after Congress voted to tighten AI chip exports to China. $MRVL: -5.3% $ARM: -4.6% $LRCX: -4.6% $AMD: -4.5% $AMAT: -4.2% $KLAC: -4.0% $NVDA: -3.9% $AMAT: -3.9% $AVGO: -3. X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Tue, 22 Dec 2026 09:23:20 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oYWRWU2xIai1HSXdlQUY5R2pmbDEtOTlERTV3U21sTUVlZGpFZ0FwaTV6OVVXWG4yWmFQeDFNQkhLSjNPTTJPQ2NURE56ZWIzVFFFai1QY2JfdGFhM2RHMQ?oc=5",
-            "query": "\"AMD\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-          },
-          {
-            "id": "community:2:twitter",
-            "ticker": "AMD",
-            "title": "Server CPU shipments are forecast to roughly triple by 2028, per GF Securities, rising from 6.6 million in 2026 to 20.7 million units in 2028, driven primarily by Nvidia\u2019s $NVDA Vera, $AMZN AWS\u2019 Graviton and Google\u2019s $GOOG Axion CPUs. $AMD $ARM",
-            "summary": "Server CPU shipments are forecast to roughly triple by 2028, per GF Securities, rising from 6.6 million in 2026 to 20.7 million units in 2028, driven primarily by Nvidia\u2019s $NVDA Vera, $AMZN AWS\u2019 Graviton and Google\u2019s $GOOG Axion CPUs. $AMD $ARM X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Wed, 23 Dec 2026 15:40:24 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5DXzNhQUc0YXlXZ2tfWlZPa19VUEFZRGZ3Y3ZVYjZLWmZEOU1udnRoWFRMTzZjT0UwaFV0Z1VDT201Qko1Q1QxaEhYOV90cnVNcUgxMnhuem15ZmM4UUl4d2RR?oc=5",
-            "query": "\"AMD\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-          }
-        ],
+        "community_items": [],
         "news_score": 0,
         "community_score": 0,
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-02-02",
-        "days_to_earnings": 40,
+        "days_to_earnings": 39,
         "event_risk": "low"
       },
       "owns_position": false,
@@ -266,8 +243,8 @@
   },
   {
     "ticker": "AVGO",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 398.38,
     "current_price": 398.38,
     "target_close": 400.6391,
@@ -296,7 +273,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -305,7 +282,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -314,7 +291,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": 0.005655,
@@ -327,16 +304,16 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "AVGO",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": 0.005655,
       "baseline_return": 0.005108,
       "realized_volatility": 0.033656,
       "short_trend": 0.02587,
       "medium_trend": 0.32658,
-      "days_to_earnings": 69,
+      "days_to_earnings": 68,
       "news_score": 0,
-      "community_score": 3,
+      "community_score": 2,
       "news_count": 0,
       "community_count": 3,
       "event_risk": "low",
@@ -379,23 +356,23 @@
             "query": "AVGO stock site:reddit.com OR site:x.com OR site:twitter.com"
           },
           {
-            "id": "community:3:twitter",
+            "id": "community:2:twitter",
             "ticker": "AVGO",
-            "title": "Michael Burry bought Nvidia calls on December 16 and sold ALL of them 5 days later. Then he bought Broadcom $AVGO. Shares and long-dated calls. He thinks Nvidia's lead is fading and AI is moving to smaller, local models, and that Broadcom wins from th",
-            "summary": "Michael Burry bought Nvidia calls on December 16 and sold ALL of them 5 days later. Then he bought Broadcom $AVGO. Shares and long-dated calls. He thinks Nvidia's lead is fading and AI is moving to smaller, local models, and that Broadcom wins from th X",
+            "title": "\ud83d\udea8TODAY: An estimated $525 BILLION in market value is wiped out at the US open as six major chip stocks plunge 3% or more. Semiconductor stocks today: AMD, $AMD: -7% Micron, $MU: -5% Nvidia, $NVDA: -4% Intel, $INTC: -4% Broadcom, $AVGO: -3% Q",
+            "summary": "\ud83d\udea8TODAY: An estimated $525 BILLION in market value is wiped out at the US open as six major chip stocks plunge 3% or more. Semiconductor stocks today: AMD, $AMD: -7% Micron, $MU: -5% Nvidia, $NVDA: -4% Intel, $INTC: -4% Broadcom, $AVGO: -3% Q X",
             "source": "X",
             "sourceType": "twitter",
-            "publishedAt": "Thu, 24 Dec 2026 17:39:19 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00b2h2Y1VxNjFta3ZTeExWY2FFWldxc01jRlNDSjJvSENIXzd1TW4tMF8zSTRGZkIyZm9RRjNMUmVRVDlveEFkS0tlb3dVZWk3Nk1HYTVuTXhWMjJ4OGw4MmtOakk?oc=5",
+            "publishedAt": "Tue, 22 Dec 2026 15:25:08 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90NHhIekFmTXRTUW9BS2xaVTFPc1lBWDhrc3BwQXJvWkltNU1ld1gyY1B5OVV6ckJnalhzcWRzcGg3dG93UWR4Z1JLeUxUdjlZZk1PLTlRTEM5RDVic0xOcw?oc=5",
             "query": "AVGO stock site:reddit.com OR site:x.com OR site:twitter.com"
           }
         ],
         "news_score": 0,
-        "community_score": 3,
+        "community_score": 2,
         "news_bias": "mixed",
         "community_label": "positive",
         "earnings_date": "2027-03-03",
-        "days_to_earnings": 69,
+        "days_to_earnings": 68,
         "event_risk": "low"
       },
       "owns_position": true,
@@ -404,8 +381,8 @@
   },
   {
     "ticker": "CLS",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 228.99,
     "current_price": 228.99,
     "target_close": 227.811,
@@ -434,7 +411,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -443,7 +420,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -452,7 +429,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.005162,
@@ -465,18 +442,18 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "CLS",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.005162,
       "baseline_return": -0.008858,
       "realized_volatility": 0.053774,
       "short_trend": -0.043324,
       "medium_trend": 0.192967,
-      "days_to_earnings": 34,
+      "days_to_earnings": 33,
       "news_score": 0,
-      "community_score": -1,
+      "community_score": 1,
       "news_count": 0,
-      "community_count": 2,
+      "community_count": 3,
       "event_risk": "low",
       "event_risk_score": 0,
       "predicted_direction": "bearish",
@@ -495,7 +472,18 @@
         "news_items": [],
         "community_items": [
           {
-            "id": "community:2:twitter",
+            "id": "community:0:twitter",
+            "ticker": "CLS",
+            "title": "Speaking of ai infrastructure stocks, $CLS just crushed it... Revs of $4.7B vs $4.39B est Revs up 62.5% YoY EPS of $2.54 vs $2.31 est EPS up 82.7% YoY Guidance... Revs of $5.25-5.55B vs $5.0B est Implies 64-74% YoY growth EPS of $2.88-3.08 vs $2.69 es",
+            "summary": "Speaking of ai infrastructure stocks, $CLS just crushed it... Revs of $4.7B vs $4.39B est Revs up 62.5% YoY EPS of $2.54 vs $2.31 est EPS up 82.7% YoY Guidance... Revs of $5.25-5.55B vs $5.0B est Implies 64-74% YoY growth EPS of $2.88-3.08 vs $2.69 es X",
+            "source": "X",
+            "sourceType": "twitter",
+            "publishedAt": "Mon, 27 Jul 2026 07:00:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBuMUlBUmxTd1ZpeUdWMUNhZTdjc3NlcjVxQ2dQNGNZRnhVOEh0QWZBdUFJckU4dzRoLS1KS0RtSjc4aHhlYlFoN2ZOR09VOWFVRTdVZVZYaS1VVnZUbERiSXh3?oc=5",
+            "query": "CLS stock site:reddit.com OR site:x.com OR site:twitter.com"
+          },
+          {
+            "id": "community:1:twitter",
             "ticker": "CLS",
             "title": "Top 10 Stocks For 2026 $CLS $MU $AMD #investing #business #stocks https://t.co/cvDwRVe2ms",
             "summary": "Top 10 Stocks For 2026 $CLS $MU $AMD #investing #business #stocks https://t.co/cvDwRVe2ms X",
@@ -518,11 +506,11 @@
           }
         ],
         "news_score": 0,
-        "community_score": -1,
+        "community_score": 1,
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-01-27",
-        "days_to_earnings": 34,
+        "days_to_earnings": 33,
         "event_risk": "low"
       },
       "owns_position": false,
@@ -531,8 +519,8 @@
   },
   {
     "ticker": "DELL",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 369.71,
     "current_price": 369.71,
     "target_close": 369.6628,
@@ -561,7 +549,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -570,7 +558,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -579,12 +567,12 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.000128,
     "adjusted_predicted_return": -0.000128,
-    "adjusted_confidence_score": 0.042131,
+    "adjusted_confidence_score": 0.042127,
     "event_risk": "low",
     "calibration_reason_codes": [],
     "calibration_enabled": false,
@@ -592,14 +580,14 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "DELL",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.000128,
       "baseline_return": 0.011094,
       "realized_volatility": 0.057822,
       "short_trend": 0.057039,
       "medium_trend": 0.244563,
-      "days_to_earnings": 63,
+      "days_to_earnings": 62,
       "news_score": 0,
       "community_score": 0,
       "news_count": 0,
@@ -626,7 +614,7 @@
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-02-25",
-        "days_to_earnings": 63,
+        "days_to_earnings": 62,
         "event_risk": "low"
       },
       "owns_position": true,
@@ -635,8 +623,8 @@
   },
   {
     "ticker": "MRVL",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 160.61,
     "current_price": 160.61,
     "target_close": 159.9483,
@@ -665,7 +653,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -674,7 +662,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -683,12 +671,12 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.004129,
     "adjusted_predicted_return": -0.004129,
-    "adjusted_confidence_score": 0.451242,
+    "adjusted_confidence_score": 0.451241,
     "event_risk": "low",
     "calibration_reason_codes": [],
     "calibration_enabled": false,
@@ -696,14 +684,14 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "MRVL",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.004129,
       "baseline_return": -0.019084,
       "realized_volatility": 0.061302,
       "short_trend": -0.091007,
       "medium_trend": 0.226686,
-      "days_to_earnings": 70,
+      "days_to_earnings": 69,
       "news_score": 0,
       "community_score": 1,
       "news_count": 0,
@@ -753,7 +741,7 @@
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-03-04",
-        "days_to_earnings": 70,
+        "days_to_earnings": 69,
         "event_risk": "low"
       },
       "owns_position": false,
@@ -762,8 +750,8 @@
   },
   {
     "ticker": "ORCL",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 120.04,
     "current_price": 120.04,
     "target_close": 120.3603,
@@ -792,7 +780,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -801,7 +789,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -810,7 +798,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": 0.002664,
@@ -823,24 +811,24 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "ORCL",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": 0.002664,
       "baseline_return": 5e-05,
       "realized_volatility": 0.041314,
       "short_trend": 0.00025,
       "medium_trend": 0.155564,
-      "days_to_earnings": 77,
+      "days_to_earnings": 76,
       "news_score": 0,
-      "community_score": 3,
+      "community_score": 0,
       "news_count": 0,
-      "community_count": 1,
+      "community_count": 0,
       "event_risk": "low",
       "event_risk_score": 0,
       "predicted_direction": "bullish",
       "direction_score": 1,
       "news_bias": "mixed",
-      "community_label": "positive"
+      "community_label": "mixed"
     },
     "metadata_json": {
       "history_points": 179,
@@ -851,25 +839,13 @@
       "current_price": 120.04000091552734,
       "research_context": {
         "news_items": [],
-        "community_items": [
-          {
-            "id": "community:1:twitter",
-            "ticker": "ORCL",
-            "title": "Last wk, strong AI related earnings from $JBL +34.3%, $ORCL +24.0%, plus $ANT +27.5% into NDX inclusion helped drive S&P/Nas/R2K +3.3%/+5.5%/+1.5%. This rally was even more impressive given oil +5% and 2/30yr ylds +5/+9 bps did not cooperate. Si",
-            "summary": "Last wk, strong AI related earnings from $JBL +34.3%, $ORCL +24.0%, plus $ANT +27.5% into NDX inclusion helped drive S&P/Nas/R2K +3.3%/+5.5%/+1.5%. This rally was even more impressive given oil +5% and 2/30yr ylds +5/+9 bps did not cooperate. Si X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Sun, 20 Dec 2026 01:19:36 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9abVh5YldUeVRGalVqa0RpNWdZUElrR09RMDhqT2pKR2Fka3N2amtRSlFVVE05b0g2OGVEYVNlWHROSlVDMVQ1bklGdlhmUzdXNFFMZFZZU1JHX0lpOVhPdUZkcw?oc=5",
-            "query": "\"ORCL\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-          }
-        ],
+        "community_items": [],
         "news_score": 0,
-        "community_score": 3,
+        "community_score": 0,
         "news_bias": "mixed",
-        "community_label": "positive",
+        "community_label": "mixed",
         "earnings_date": "2027-03-11",
-        "days_to_earnings": 77,
+        "days_to_earnings": 76,
         "event_risk": "low"
       },
       "owns_position": true,
@@ -878,8 +854,8 @@
   },
   {
     "ticker": "SMCI",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 27.68,
     "current_price": 27.68,
     "target_close": 27.6336,
@@ -908,7 +884,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -917,7 +893,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -926,7 +902,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.001679,
@@ -939,18 +915,18 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "SMCI",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.001679,
       "baseline_return": 0.016877,
       "realized_volatility": 0.06163,
       "short_trend": 0.08805,
       "medium_trend": 0.187473,
-      "days_to_earnings": 40,
+      "days_to_earnings": 39,
       "news_score": 0,
-      "community_score": 1,
+      "community_score": 0,
       "news_count": 0,
-      "community_count": 1,
+      "community_count": 0,
       "event_risk": "low",
       "event_risk_score": 0,
       "predicted_direction": "bearish",
@@ -967,25 +943,13 @@
       "current_price": 27.68000030517578,
       "research_context": {
         "news_items": [],
-        "community_items": [
-          {
-            "id": "community:3:twitter",
-            "ticker": "SMCI",
-            "title": "$SMCI reported fiscal first-quarter revenue of $19.95B, up from $5.02B a year ago, and raised its full-year forecast to $72B to $82B. Analysts expected $14.98B in revenue and $1.06 in adjusted earnings per share. Super Micro reported $1.81 and guided seco",
-            "summary": "$SMCI reported fiscal first-quarter revenue of $19.95B, up from $5.02B a year ago, and raised its full-year forecast to $72B to $82B. Analysts expected $14.98B in revenue and $1.06 in adjusted earnings per share. Super Micro reported $1.81 and guided seco X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Tue, 03 Nov 2026 08:00:00 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBKczVfamw1aHBfNEpQX2JfZkJZbXB4VHV5NTdkczVyMFRUUmtLakxPQVJmYU8yQ1RSX1ZOU0stdFB6N2xzUlBJenJ3ZDdvSG5aV0gta2E1aEZfYkJOYkxueFZxWQ?oc=5",
-            "query": "\"SMCI\" stock site:reddit.com OR site:x.com OR site:twitter.com"
-          }
-        ],
+        "community_items": [],
         "news_score": 0,
-        "community_score": 1,
+        "community_score": 0,
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-02-02",
-        "days_to_earnings": 40,
+        "days_to_earnings": 39,
         "event_risk": "low"
       },
       "owns_position": false,
@@ -994,8 +958,8 @@
   },
   {
     "ticker": "SPCX",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 155.15,
     "current_price": 155.15,
     "target_close": 155.552,
@@ -1024,7 +988,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -1033,7 +997,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -1042,7 +1006,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": 0.002588,
@@ -1055,18 +1019,18 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "SPCX",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": 0.002588,
       "baseline_return": 0.003564,
       "realized_volatility": 0.047596,
       "short_trend": 0.017978,
       "medium_trend": 0.217436,
-      "days_to_earnings": 47,
+      "days_to_earnings": 46,
       "news_score": 0,
       "community_score": 5,
       "news_count": 0,
-      "community_count": 3,
+      "community_count": 2,
       "event_risk": "low",
       "event_risk_score": 0,
       "predicted_direction": "bullish",
@@ -1096,25 +1060,14 @@
             "query": "SPCX stock site:reddit.com OR site:x.com OR site:twitter.com"
           },
           {
-            "id": "community:2:twitter",
+            "id": "community:1:twitter",
             "ticker": "SPCX",
-            "title": "$SPCX Stock Certificates printed and framed! Thank you again @SpaceX and @elonmusk. I had Grok Bot take my Screenshots and improve the resolution then send them to my local Walgreens to print them in a Matte finish. It even added a coupon code maki",
-            "summary": "$SPCX Stock Certificates printed and framed! Thank you again @SpaceX and @elonmusk. I had Grok Bot take my Screenshots and improve the resolution then send them to my local Walgreens to print them in a Matte finish. It even added a coupon code maki X",
+            "title": "US stock sales are outpacing buybacks by a margin rarely seen in a century, per Bloomberg. Almost half the supply comes from Anthropic, SpaceX, $SPCX, and Alphabet, $GOOGL, which announced an $80 billion stock sale to fund AI data centers.",
+            "summary": "US stock sales are outpacing buybacks by a margin rarely seen in a century, per Bloomberg. Almost half the supply comes from Anthropic, SpaceX, $SPCX, and Alphabet, $GOOGL, which announced an $80 billion stock sale to fund AI data centers. X",
             "source": "X",
             "sourceType": "twitter",
-            "publishedAt": "Mon, 21 Dec 2026 20:37:27 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRSUdQeTROYVJycjZzM0tkY01MaEdsU3FKWHpsV05uc2tULXF2bWd2WjNCUXNSWFNFLVJCZE1TVXNUTE9MdjVua214YV9jdzczX1VCRzF6LVVGVUk?oc=5",
-            "query": "SPCX stock site:reddit.com OR site:x.com OR site:twitter.com"
-          },
-          {
-            "id": "community:3:twitter",
-            "ticker": "SPCX",
-            "title": "SpaceX $SPCX just sent out this press release: \"SpaceX Shares Now in the Hands of 9.2 Million American Children December 21, 2026 In the first distribution under our commitment to donate a SpaceX share to every American child eligible, SpaceX has now",
-            "summary": "SpaceX $SPCX just sent out this press release: \"SpaceX Shares Now in the Hands of 9.2 Million American Children December 21, 2026 In the first distribution under our commitment to donate a SpaceX share to every American child eligible, SpaceX has now X",
-            "source": "X",
-            "sourceType": "twitter",
-            "publishedAt": "Mon, 21 Dec 2026 18:57:47 GMT",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByWTRmbi1XVHFSc1M0RXdrNnJnaGVsYzJLWXZ1UkR0R2FUYWJONHdDQkdVbDBKalpRM2RMT0FleU9NbU5UbjNYX3JVcXZ2a08tZ3pjdmhxMm9hWC1BY1NXcW1scw?oc=5",
+            "publishedAt": "Fri, 25 Dec 2026 16:01:00 GMT",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zOFMtRlQzeXhYTE41SHFkNUZycHQ4V1Q2SVdMWDJ6cEN5V0hIdHU2ZG9iR0V2UWpNZkhYNUNhX3JHRUZqQzh2OWVfVkFEQkE1VUc3LXFBc1BraF9XZjFnckZsMEt6Zw?oc=5",
             "query": "SPCX stock site:reddit.com OR site:x.com OR site:twitter.com"
           }
         ],
@@ -1123,7 +1076,7 @@
         "news_bias": "mixed",
         "community_label": "positive",
         "earnings_date": "2027-02-09",
-        "days_to_earnings": 47,
+        "days_to_earnings": 46,
         "event_risk": "low"
       },
       "owns_position": true,
@@ -1132,8 +1085,8 @@
   },
   {
     "ticker": "SYM",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 34.07,
     "current_price": 34.07,
     "target_close": 34.1979,
@@ -1162,7 +1115,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -1171,7 +1124,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -1180,7 +1133,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": 0.003746,
@@ -1193,14 +1146,14 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "SYM",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": 0.003746,
       "baseline_return": 0.008086,
       "realized_volatility": 0.037648,
       "short_trend": 0.041259,
       "medium_trend": -0.103893,
-      "days_to_earnings": 39,
+      "days_to_earnings": 38,
       "news_score": 0,
       "community_score": 1,
       "news_count": 0,
@@ -1250,7 +1203,7 @@
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-02-01",
-        "days_to_earnings": 39,
+        "days_to_earnings": 38,
         "event_risk": "low"
       },
       "owns_position": true,
@@ -1259,8 +1212,8 @@
   },
   {
     "ticker": "VRT",
-    "as_of_date": "2026-12-24",
-    "target_date": "2026-12-25",
+    "as_of_date": "2026-12-25",
+    "target_date": "2026-12-26",
     "current_close": 185.55,
     "current_price": 185.55,
     "target_close": 184.5968,
@@ -1289,7 +1242,7 @@
         "confidence_band": "highest",
         "expected_accuracy_note": "Closest horizon tends to be the most reliable.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.000503
+        "measured_mae": 0.000502
       },
       {
         "horizon_days": 3,
@@ -1298,7 +1251,7 @@
         "confidence_band": "moderate",
         "expected_accuracy_note": "Medium-range forecast is useful, but less reliable than 1D.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.001245
+        "measured_mae": 0.001242
       },
       {
         "horizon_days": 5,
@@ -1307,7 +1260,7 @@
         "confidence_band": "lower",
         "expected_accuracy_note": "Farther-out forecast is directional context, not precision.",
         "measured_hit_rate": 1.0,
-        "measured_mae": 0.002629
+        "measured_mae": 0.002622
       }
     ],
     "base_predicted_return": -0.00515,
@@ -1320,14 +1273,14 @@
     "calibration_features": {
       "feature_version": 1,
       "ticker": "VRT",
-      "as_of_date": "2026-12-24",
-      "target_date": "2026-12-25",
+      "as_of_date": "2026-12-25",
+      "target_date": "2026-12-26",
       "predicted_return": -0.00515,
       "baseline_return": -0.005087,
       "realized_volatility": 0.047733,
       "short_trend": -0.025114,
       "medium_trend": 0.070254,
-      "days_to_earnings": 48,
+      "days_to_earnings": 47,
       "news_score": 0,
       "community_score": 0,
       "news_count": 0,
@@ -1354,7 +1307,7 @@
         "news_bias": "mixed",
         "community_label": "mixed",
         "earnings_date": "2027-02-10",
-        "days_to_earnings": 48,
+        "days_to_earnings": 47,
         "event_risk": "low"
       },
       "owns_position": false,
